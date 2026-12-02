@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Romain Danlos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Romain Danlos</a>
+            <div class="nav-right">
+                <nav aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html#accueil" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="index.html#apropos" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="projets.html" data-i18n="nav_projects">Projets</a></li>
+                        <li><a href="index.html#experiences" data-i18n="nav_exp">Expériences</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher">
+                    <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <select id="lang-select" aria-label="Choisir la langue">
+                        <option value="fr">🇫🇷 FR — Français</option>
+                        <option value="en">🇬🇧 EN — English</option>
+                        <option value="ja">🇯🇵 JA — 日本語 (自動翻訳)</option>
+                        <option value="zh">🇨🇳 ZH — 中文 (自动翻译)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
+    </header>
+
+    <!-- 1. ACCUEIL -->
+    <section id="accueil" class="hero">
+        <div class="container hero-box">
+            <span class="eyebrow" data-i18n="hero_eyebrow">BUT GEII — Électronique &amp; Systèmes Embarqués</span>
+            <h1 data-i18n="hero_title">Concevoir et valider des systèmes matériels et logiciels fiables.</h1>
+            <p data-i18n="hero_desc">
+                Étudiant en BUT GEII à l'IUT de Montpellier, je m'intéresse à la conception de cartes électroniques,
+                au développement embarqué sur microcontrôleurs et à la création d'outils logiciels.
+            </p>
+            <div class="competence-pills">
+                <span class="pill" data-i18n="pill_elec">Électronique</span>
+                <span class="pill" data-i18n="pill_emb">Systèmes Embarqués</span>
+                <span class="pill" data-i18n="pill_soft">Développement Logiciel</span>
+            </div>
+            <div class="btn-group">
+                <a href="projets.html" class="btn btn-primary" data-i18n="btn_all_projects">Explorer mes projets</a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="btn_contact">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. À PROPOS -->
+    <section id="apropos" class="alt-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_title">À propos</h2>
+            <p class="section-lead" data-i18n="about_lead">Mon profil, mon parcours académique, mes compétences techniques et mon curriculum vitae.</p>
+
+            <div class="about-bio">
+                <p data-i18n="about_p1">
+                    Actuellement étudiant en BUT Génie Électrique et Informatique Industrielle (GEII) à l'IUT de Montpellier,
+                    je me spécialise en électronique et systèmes embarqués. J'apprécie particulièrement les projets complets qui relient
+                    le matériel et le logiciel : de l'analyse fonctionnelle et la conception de schémas sous KiCad jusqu'à la programmation
+                    de microcontrôleurs STM32 en C/C++ et aux phases de tests sur banc de mesure.
+                </p>
+                <p data-i18n="about_p2">
+                    Mon parcours est également marqué par une ouverture internationale forte, notamment grâce à une année d'échange scolaire
+                    au lycée aux États-Unis (Mendon High School, Michigan) qui m'a permis d'acquérir un niveau d'anglais courant (C1)
+                    et une grande capacité d'adaptation. En parallèle de mes études, je m'investis dans la vie étudiante au sein du BDE GEII
+                    et développe des applications mobiles et outils logiciels sur mon temps libre.
+                </p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <h3 data-i18n="about_edu_title">Parcours académique</h3>
+                    <ul>
+                        <li data-i18n="about_but"><strong>BUT GEII — IUT de Montpellier :</strong> Parcours Électronique et systèmes embarqués.</li>
+                        <li data-i18n="about_usa"><strong>Année d'échange (2024–2025) :</strong> Mendon High School, Michigan (USA) — Anglais courant (C1).</li>
+                        <li data-i18n="about_bac"><strong>Baccalauréat &amp; Certifications :</strong> Spécialités Mathématiques &amp; Sciences de l'Ingénieur, titulaire du BIA.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="about_skills_title">Compétences techniques</h3>
+                    <ul>
+                        <li data-i18n="about_skill_elec"><strong>Électronique &amp; CAO :</strong> Schématique et routage PCB (KiCad), simulation analogique et logique (VHDL, Quartus).</li>
+                        <li data-i18n="about_skill_emb"><strong>Systèmes embarqués :</strong> Programmation microcontrôleurs STM32 en C/C++, bus de communication, tests et mesures.</li>
+                        <li data-i18n="about_skill_soft"><strong>Développement logiciel :</strong> Applications mobiles (Flutter/Dart), développement Kotlin/Java et scripts.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="about_cv_title">CV &amp; Objectif</h3>
+                    <p data-i18n="about_cv_desc">
+                        Retrouve le détail de ma formation, mes projets techniques et mes expériences. Choisis la version du CV à télécharger :
+                    </p>
+                    <button type="button" id="toggle-cv-choice" class="btn btn-primary" data-i18n="btn_dl_cv">Télécharger le CV (PDF)</button>
+
+                    <div id="cv-choice-box" class="cv-choice-box hidden" role="region" aria-label="Choix de la langue du CV">
+                        <span class="cv-choice-title" data-i18n="cv_choose_prompt">Quelle version du CV souhaites-tu télécharger ?</span>
+                        <div class="cv-choice-buttons">
+                            <a href="assets/cv-romain-danlos-fr.pdf" class="btn btn-primary btn-sm" download data-i18n="cv_btn_fr">🇫🇷 CV Français</a>
+                            <a href="assets/cv-romain-danlos-en.pdf" class="btn btn-secondary btn-sm" download data-i18n="cv_btn_en">🇬🇧 CV Anglais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PROJETS (PREVIEW — VOITURE RADIOCOMMANDÉE EN COURS MISE EN AVANT) -->
+    <section id="projets-preview">
+        <div class="container">
+            <h2 class="section-title" data-i18n="preview_title">Projets</h2>
+            <p class="section-lead" data-i18n="preview_lead">Projet actuellement en cours de développement, avant de découvrir l'ensemble des réalisations.</p>
+
+            <div class="featured-preview featured-card-highlight">
+                <div class="preview-media">
+                    <img src="assets/images/voiture-rc.jpg" alt="Voiture radiocommandée en cours" onerror="this.style.display='none'" />
+                    <div class="project-media-fallback">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                        <span>assets/images/voiture-rc.jpg</span>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="status-wip" data-i18n="badge_wip">En cours</span>
+                    <span class="ac-badge" style="margin-left: 0.35rem;">PCB • RF 2.4 GHz / BLE • Firmware</span>
+                    <h3 style="margin-top: 0.75rem; font-size: 1.4rem;" data-i18n="feat_proj_name">Voiture radiocommandée &amp; télécommande sur mesure</h3>
+                    <p style="font-weight: 600; color: var(--ink); margin-bottom: 0.5rem;" data-i18n="feat_proj_subtitle">Conception matérielle, liaison sans fil et programmation embarquée</p>
+                    <p data-i18n="feat_proj_desc">
+                        Développement en cours d'un châssis radiocommandé et de sa télécommande associée : conception de circuits imprimés,
+                        liaison sans fil (2.4 GHz / Bluetooth) et firmware microcontrôleur pour le pilotage et les essais.
+                    </p>
+                    <div class="tags" style="margin-bottom: 1.35rem;">
+                        <span class="tag">PCB / KiCad</span>
+                        <span class="tag">2.4 GHz / BLE</span>
+                        <span class="tag">Firmware</span>
+                        <span class="tag">Embarqué</span>
+                    </div>
+                    <a href="projets.html" class="btn btn-primary" data-i18n="btn_see_all_projects">Voir tous mes projets &amp; compétences →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. EXPÉRIENCES -->
+    <section id="experiences" class="alt-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="exp_title">Expériences</h2>
+            <p class="section-lead" data-i18n="exp_lead">Objectifs professionnels et expériences de terrain.</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <div class="exp-meta" data-i18n="exp1_date">À partir de Mai 2027</div>
+                    <h3 data-i18n="exp1_title">Recherche de stage international</h3>
+                    <p data-i18n="exp1_desc">Recherche d'une opportunité de stage technique à l'international en électronique et systèmes embarqués.</p>
+                </div>
+
+                <div class="card">
+                    <div class="exp-meta" data-i18n="exp2_date">Expérience saisonnière</div>
+                    <h3 data-i18n="exp2_title">Saisonnier — Plagiste</h3>
+                    <p data-i18n="exp2_desc">Accueil, organisation, réactivité et travail en équipe dans un environnement à forte fréquentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact_title">Contact</h2>
+            <p class="section-lead" data-i18n="contact_lead">Échangeons autour d'un projet, d'un stage ou d'une collaboration.</p>
+
+            <div class="grid-3">
+                <div class="card">
+                    <h3 data-i18n="contact_mail_label">Email</h3>
+                    <p>rdanlos.romain@gmail.com</p>
+                    <a href="mailto:rdanlos.romain@gmail.com" class="btn btn-primary" data-i18n="contact_mail_btn">Envoyer un mail</a>
+                </div>
+
+                <div class="card">
+                    <h3>WhatsApp</h3>
+                    <p>+33 6 59 26 52 59</p>
+                    <a href="https://wa.me/33659265259" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contact_wa_btn">Discuter sur WhatsApp</a>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="contact_social_label">Réseau professionnel</h3>
+                    <p>LinkedIn — Romain Danlos</p>
+                    <a href="https://www.linkedin.com/in/romain-danlos/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contact_li_btn">Voir mon profil LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footer_text">Romain Danlos — Portfolio BUT GEII</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script>
+        const toggleCvBtn = document.getElementById("toggle-cv-choice");
+        const cvChoiceBox = document.getElementById("cv-choice-box");
+        if (toggleCvBtn && cvChoiceBox) {
+            toggleCvBtn.addEventListener("click", () => {
+                cvChoiceBox.classList.toggle("hidden");
+            });
+        }
+    </script>
+</body>
+</html>
