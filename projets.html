@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projets — Romain Danlos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Romain Danlos</a>
+            <div class="nav-right">
+                <nav aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html#accueil" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="index.html#apropos" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="projets.html" class="active-link" data-i18n="nav_projects">Projets</a></li>
+                        <li><a href="index.html#experiences" data-i18n="nav_exp">Expériences</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher">
+                    <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <select id="lang-select" aria-label="Choisir la langue">
+                        <option value="fr">🇫🇷 FR — Français</option>
+                        <option value="en">🇬🇧 EN — English</option>
+                        <option value="ja">🇯🇵 JA — 日本語 (自動翻訳)</option>
+                        <option value="zh">🇨🇳 ZH — 中文 (自动翻译)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div style="margin-bottom: 1.5rem;">
+                <a href="index.html" class="btn btn-secondary" data-i18n="btn_back_home">← Retour à l'accueil</a>
+            </div>
+
+            <h1 class="section-title" data-i18n="projects_page_title">Tous mes Projets &amp; Compétences</h1>
+            <p class="section-lead" data-i18n="projects_page_lead">
+                Ensemble de mes projets scolaires et personnels en électronique, systèmes embarqués et développement logiciel, associés aux apprentissages critiques de BUT GEII.
+            </p>
+
+            <div class="filters" role="group">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Tous</button>
+                <button class="filter-btn" data-filter="scolaire" data-i18n="filter_school">Projets scolaires</button>
+                <button class="filter-btn" data-filter="personnel" data-i18n="filter_personal">Projets personnels</button>
+            </div>
+
+            <div class="grid-3" id="projects-grid">
+                <!-- p0 : Voiture radiocommandée (SCOLAIRE - EN COURS) -->
+                <article class="card project-card project-item featured-card-highlight" data-category="scolaire" data-project="p0" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/voiture-rc.jpg" alt="Voiture radiocommandée en cours" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/voiture-rc.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-wip" data-i18n="badge_wip">En cours</span>
+                            <span class="category-pill" data-i18n="cat_school">Projet scolaire</span>
+                        </div>
+                        <h3 data-i18n="p0_title">Voiture radiocommandée &amp; télécommande</h3>
+                        <p data-i18n="p0_desc">Conception matérielle PCB, liaison sans fil (2.4 GHz / Bluetooth) et programmation embarquée en cours de réalisation.</p>
+                        <span class="ac-badge">AC21.01 • AC21.02 • AC22.01 • AC24.01ESE • AC24.02ESE</span>
+                        <div class="tags">
+                            <span class="tag">PCB</span>
+                            <span class="tag">2.4 GHz / BLE</span>
+                            <span class="tag">Firmware</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p1 : Robot suiveur de ligne (SCOLAIRE - TERMINÉ) -->
+                <article class="card project-card project-item" data-category="scolaire" data-project="p1" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/robot-suiveur.jpg" alt="Robot suiveur de ligne" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/robot-suiveur.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-done" data-i18n="badge_done">Terminé</span>
+                            <span class="category-pill" data-i18n="cat_school">Projet scolaire</span>
+                        </div>
+                        <h3 data-i18n="p1_title">Robot suiveur de ligne (KiCad)</h3>
+                        <p data-i18n="p1_desc">Conception schématique, routage PCB et préparation à la fabrication pour un robot suiveur de ligne.</p>
+                        <span class="ac-badge">AC11.01 • AC11.03</span>
+                        <div class="tags">
+                            <span class="tag">KiCad</span>
+                            <span class="tag">PCB</span>
+                            <span class="tag">PWM</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p2 : Testeur de batterie (SCOLAIRE - TERMINÉ) -->
+                <article class="card project-card project-item" data-category="scolaire" data-project="p2" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/testeur-batterie.jpg" alt="Testeur de batterie" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/testeur-batterie.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-done" data-i18n="badge_done">Terminé</span>
+                            <span class="category-pill" data-i18n="cat_school">Projet scolaire</span>
+                        </div>
+                        <h3 data-i18n="p2_title">Testeur de batterie (KiCad)</h3>
+                        <p data-i18n="p2_desc">Conception de carte et réalisation d'essais pour vérifier les mesures de tension et le comportement matériel.</p>
+                        <span class="ac-badge">AC11.03 • AC12.01</span>
+                        <div class="tags">
+                            <span class="tag">KiCad</span>
+                            <span class="tag">Mesures</span>
+                            <span class="tag">Essais</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p3 : Capteur de température (SCOLAIRE - TERMINÉ) -->
+                <article class="card project-card project-item" data-category="scolaire" data-project="p3" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/capteur-temperature.jpg" alt="Capteur de température" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/capteur-temperature.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-done" data-i18n="badge_done">Terminé</span>
+                            <span class="category-pill" data-i18n="cat_school">Projet scolaire</span>
+                        </div>
+                        <h3 data-i18n="p3_title">Capteur de température (KiCad)</h3>
+                        <p data-i18n="p3_desc">Routage de carte d'acquisition thermique et validation expérimentale des relevés de température.</p>
+                        <span class="ac-badge">AC11.03 • AC12.01</span>
+                        <div class="tags">
+                            <span class="tag">KiCad</span>
+                            <span class="tag">Capteurs</span>
+                            <span class="tag">Validation</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p4 : STM32 C/C++ (SCOLAIRE - TERMINÉ) -->
+                <article class="card project-card project-item" data-category="scolaire" data-project="p4" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/stm32.jpg" alt="Développement STM32" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/stm32.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-done" data-i18n="badge_done">Terminé</span>
+                            <span class="category-pill" data-i18n="cat_school">Projet scolaire</span>
+                        </div>
+                        <h3 data-i18n="p4_title">Développement STM32 en C/C++</h3>
+                        <p data-i18n="p4_desc">Prototypage de firmware, gestion de périphériques/affichage et débogage sur cible embarquée.</p>
+                        <span class="ac-badge">AC11.02 • AC12.02 • AC21.01 • AC23.03 • AC23.04</span>
+                        <div class="tags">
+                            <span class="tag">STM32</span>
+                            <span class="tag">C / C++</span>
+                            <span class="tag">Embarqué</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p5 : App mobile gestion de penderie (PERSONNEL - EN COURS - SANS AC) -->
+                <article class="card project-card project-item" data-category="personnel" data-project="p5" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/app-penderie.jpg" alt="Application mobile de gestion de penderie" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/app-penderie.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-wip" data-i18n="badge_wip">En cours</span>
+                            <span class="category-pill" data-i18n="cat_personal">Projet personnel</span>
+                        </div>
+                        <h3 data-i18n="p5_title">App mobile de gestion de penderie</h3>
+                        <p data-i18n="p5_desc">Application mobile pour organiser et retrouver facilement ses vêtements au quotidien.</p>
+                        <div class="tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+
+                <!-- p6 : Modding Minecraft (PERSONNEL - EN COURS - SANS AC) -->
+                <article class="card project-card project-item" data-category="personnel" data-project="p6" tabindex="0" role="button">
+                    <div class="project-media">
+                        <img src="assets/images/modding-minecraft.jpg" alt="Modding Minecraft Kotlin" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/modding-minecraft.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="status-row">
+                            <span class="status-wip" data-i18n="badge_wip">En cours</span>
+                            <span class="category-pill" data-i18n="cat_personal">Projet personnel</span>
+                        </div>
+                        <h3 data-i18n="p6_title">Modding Minecraft en Kotlin</h3>
+                        <p data-i18n="p6_desc">Développement de fonctionnalités personnalisées, tests et résolution d'erreurs d'exécution.</p>
+                        <div class="tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Fabric</span>
+                            <span class="tag">Outils</span>
+                        </div>
+                        <span class="card-more-hint" data-i18n="card_click_more">Cliquer pour plus de détails →</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Matrice Compétences BUT 1 -->
+            <!-- Matrice Compétences BUT 1 & BUT 2 ESE -->
+            <div class="matrix-box" id="competences-but">
+                <h3 data-i18n="matrix_title">Associer projets scolaires aux compétences (BUT 1 &amp; BUT 2 GEII — Parcours ESE)</h3>
+                <div class="grid-2">
+                    <div>
+                        <h4 data-i18n="comp_concevoir">Concevoir — Niveau B.U.T. 1 &amp; B.U.T. 2 (Fiabiliser les solutions)</h4>
+                        <ul>
+                            <li data-i18n="ac1101"><strong>AC11.01 | Produire une analyse fonctionnelle d'un système simple :</strong> Spécifications et commande moteur (PWM) du robot suiveur de ligne.</li>
+                            <li data-i18n="ac1102"><strong>AC11.02 | Réaliser un prototype pour des solutions techniques matériel et/ou logiciel :</strong> Prototypage de firmware STM32 en C/C++ et interfaçage matériel.</li>
+                            <li data-i18n="ac1103"><strong>AC11.03 | Rédiger un dossier de fabrication à partir d'un dossier de conception :</strong> Préparation des fichiers de fabrication KiCad (robot, testeur de batterie, capteur de température).</li>
+                            <li data-i18n="ac2101"><strong>AC21.01 | Proposer des solutions techniques liées à l'analyse fonctionnelle :</strong> Choix de l'architecture STM32, du driver moteur, des bus et des liaisons RF 2.4 GHz / BLE (voiture RC).</li>
+                            <li data-i18n="ac2102"><strong>AC21.02 | Dérisquer les solutions techniques retenues :</strong> Dimensionnement électrique, protection contre les pertes de signal (fail-safe) et validation par sous-ensembles.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 data-i18n="comp_verifier">Vérifier — Niveau B.U.T. 1 &amp; B.U.T. 2 (Protocole de tests)</h4>
+                        <ul>
+                            <li data-i18n="ac1201"><strong>AC12.01 | Appliquer une procédure d'essais :</strong> Tests et validation des mesures sur le testeur de batterie et le capteur de température.</li>
+                            <li data-i18n="ac1202"><strong>AC12.02 | Identifier un dysfonctionnement :</strong> Débogage sur cible STM32, contrôle de routage PCB et mesures à l'oscilloscope.</li>
+                            <li data-i18n="ac1203"><strong>AC12.03 | Décrire un dysfonctionnement :</strong> Documentation claire des écarts et anomalies relevés lors des essais.</li>
+                            <li data-i18n="ac2201"><strong>AC22.01 | Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système :</strong> Définition du plan de validation RF, PWM et télémétrie de la voiture RC.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 data-i18n="comp_maintenir">Maintenir — Niveau B.U.T. 2 (Diagnostic &amp; Maintenance)</h4>
+                        <ul>
+                            <li data-i18n="ac2303"><strong>AC23.03 | Diagnostiquer un dysfonctionnement dans un système :</strong> Analyse des signaux sur bus de communication et contrôle matériel sur carte embarquée.</li>
+                            <li data-i18n="ac2304"><strong>AC23.04 | Identifier la cause racine du dysfonctionnement :</strong> Isolation des pannes matérielles/logicielles via débogueur matériel et oscilloscope sur cible STM32.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 data-i18n="comp_implanter">Implanter (Parcours ESE) — Niveau B.U.T. 2 (Démarche qualité)</h4>
+                        <ul>
+                            <li data-i18n="ac2401"><strong>AC24.01ESE | Appliquer une procédure de fabrication pour implanter les composants matériels et/ou logiciels :</strong> Assemblage des cartes PCB et flashage du firmware embarqué selon le dossier de fabrication.</li>
+                            <li data-i18n="ac2402"><strong>AC24.02ESE | Évaluer la conformité du système :</strong> Vérification électrique et fonctionnelle des cartes réalisées par rapport aux schémas et spécifications.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POP-UP MODALE PROJET -->
+    <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-dialog">
+            <button type="button" id="modal-close" class="modal-close-btn" aria-label="Fermer la fenêtre">&times;</button>
+            <div class="modal-scroll-area">
+                <div class="modal-media" id="modal-media-container"></div>
+                <div class="modal-content">
+                    <div id="modal-badges" class="modal-badges"></div>
+                    <h2 id="modal-title" class="modal-title"></h2>
+                    <p id="modal-lead" class="modal-lead"></p>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_context">Contexte &amp; Objectifs</h3>
+                        <p id="modal-context"></p>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_tech">Réalisations techniques</h3>
+                        <ul id="modal-tech-list"></ul>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_result">Résultats &amp; Validation</h3>
+                        <p id="modal-result"></p>
+                    </div>
+
+                    <div id="modal-tags" class="tags modal-tags"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p data-i18n="footer_text">Romain Danlos — Portfolio BUT GEII</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script>
+        // Filtrage des projets
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const projectItems = document.querySelectorAll(".project-item");
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach((b) => b.classList.remove("active"));
+                btn.classList.add("active");
+                const filter = btn.dataset.filter;
+                projectItems.forEach((item) => {
+                    const match = filter === "all" || item.dataset.category === filter;
+                    item.classList.toggle("hidden", !match);
+                });
+            });
+        });
+
+        // Gestion de la pop-up détaillée
+        const modal = document.getElementById("project-modal");
+        const modalCloseBtn = document.getElementById("modal-close");
+        const modalMedia = document.getElementById("modal-media-container");
+        const modalBadges = document.getElementById("modal-badges");
+        const modalTitle = document.getElementById("modal-title");
+        const modalLead = document.getElementById("modal-lead");
+        const modalContext = document.getElementById("modal-context");
+        const modalTechList = document.getElementById("modal-tech-list");
+        const modalResult = document.getElementById("modal-result");
+        const modalTags = document.getElementById("modal-tags");
+
+        function openProjectModal(card) {
+            const projId = card.dataset.project;
+            const lang = localStorage.getItem("portfolio_lang") || "fr";
+            const dict = (typeof translations !== "undefined" && translations[lang]) ? translations[lang] : translations.fr;
+            const details = (dict.project_details && dict.project_details[projId]) || translations.fr.project_details[projId];
+
+            if (!details) return;
+
+            // Copie du visuel de la carte
+            const cardMedia = card.querySelector(".project-media");
+            modalMedia.innerHTML = cardMedia ? cardMedia.innerHTML : "";
+
+            // Copie des badges (Statut + Catégorie + AC éventuel)
+            modalBadges.innerHTML = "";
+            const statusBadge = card.querySelector(".status-wip, .status-done");
+            const catPill = card.querySelector(".category-pill");
+            const ac = card.querySelector(".ac-badge");
+            if (statusBadge) modalBadges.appendChild(statusBadge.cloneNode(true));
+            if (catPill) modalBadges.appendChild(catPill.cloneNode(true));
+            if (ac) modalBadges.appendChild(ac.cloneNode(true));
+
+            // Textes
+            modalTitle.textContent = dict[projId + "_title"] || "";
+            modalLead.textContent = dict[projId + "_desc"] || "";
+            modalContext.textContent = details.context;
+            modalResult.textContent = details.result;
+
+            // Liste technique
+            modalTechList.innerHTML = "";
+            details.tech.forEach((item) => {
+                const li = document.createElement("li");
+                li.innerHTML = item;
+                modalTechList.appendChild(li);
+            });
+
+            // Tags
+            const cardTags = card.querySelector(".tags");
+            modalTags.innerHTML = cardTags ? cardTags.innerHTML : "";
+
+            modal.classList.remove("hidden");
+            document.body.style.overflow = "hidden";
+            modal.querySelector(".modal-scroll-area").scrollTop = 0;
+        }
+
+        function closeProjectModal() {
+            modal.classList.add("hidden");
+            document.body.style.overflow = "";
+        }
+
+        projectItems.forEach((card) => {
+            card.addEventListener("click", () => openProjectModal(card));
+            card.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    openProjectModal(card);
+                }
+            });
+        });
+
+        modalCloseBtn.addEventListener("click", closeProjectModal);
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) closeProjectModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+                closeProjectModal();
+            }
+        });
+    </script>
+</body>
+</html>
