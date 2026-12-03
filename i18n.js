@@ -69,8 +69,8 @@ const translations = {
         p0_desc: "Conception matérielle PCB, liaison sans fil (2.4 GHz / Bluetooth) et programmation embarquée en cours de réalisation.",
         p1_title: "Robot suiveur de ligne (KiCad)",
         p1_desc: "Conception schématique, routage PCB et préparation à la fabrication pour un robot suiveur de ligne.",
-        p2_title: "Testeur de batterie (KiCad)",
-        p2_desc: "Conception de carte et réalisation d'essais pour vérifier les mesures de tension et le comportement matériel.",
+        p2_title: "Dé électronique (Afficheur 7 segments)",
+        p2_desc: "Vérification fonctionnelle d'une carte générant un chiffre de 1 à 6 sur afficheur 7 segments et diagnostic de pannes.",
         p3_title: "Capteur de température (KiCad)",
         p3_desc: "Routage de carte d'acquisition thermique et validation expérimentale des relevés de température.",
         p4_title: "Développement STM32 en C/C++",
@@ -86,11 +86,11 @@ const translations = {
         comp_implanter: "Implanter (Parcours ESE) — Niveau B.U.T. 2 (Démarche qualité)",
         ac1101: "<strong>AC11.01 | Produire une analyse fonctionnelle d'un système simple :</strong> Spécifications et commande moteur (PWM) du robot suiveur de ligne.",
         ac1102: "<strong>AC11.02 | Réaliser un prototype pour des solutions techniques matériel et/ou logiciel :</strong> Prototypage de firmware STM32 en C/C++ et interfaçage matériel.",
-        ac1103: "<strong>AC11.03 | Rédiger un dossier de fabrication à partir d'un dossier de conception :</strong> Préparation des fichiers de fabrication KiCad (robot, testeur de batterie, capteur de température).",
+        ac1103: "<strong>AC11.03 | Rédiger un dossier de fabrication à partir d'un dossier de conception :</strong> Préparation des fichiers de fabrication KiCad (robot suiveur de ligne, capteur de température).",
         ac2101: "<strong>AC21.01 | Proposer des solutions techniques liées à l'analyse fonctionnelle :</strong> Choix de l'architecture STM32, du driver moteur, des bus et des liaisons RF 2.4 GHz / BLE (voiture RC).",
         ac2102: "<strong>AC21.02 | Dérisquer les solutions techniques retenues :</strong> Dimensionnement électrique, protection contre les pertes de signal (fail-safe) et validation par sous-ensembles.",
-        ac1201: "<strong>AC12.01 | Appliquer une procédure d'essais :</strong> Tests et validation des mesures sur le testeur de batterie et le capteur de température.",
-        ac1202: "<strong>AC12.02 | Identifier un dysfonctionnement :</strong> Débogage sur cible STM32, contrôle de routage PCB et mesures à l'oscilloscope.",
+        ac1201: "<strong>AC12.01 | Appliquer une procédure d'essais :</strong> Tests bloc par bloc et global sur le dé électronique et validation du capteur de température.",
+        ac1202: "<strong>AC12.02 | Identifier un dysfonctionnement :</strong> Localisation de pannes par analyse des signaux d'entrée/sortie sur le dé électronique, débogage STM32 et mesures à l'oscilloscope.",
         ac1203: "<strong>AC12.03 | Décrire un dysfonctionnement :</strong> Documentation claire des écarts et anomalies relevés lors des essais.",
         ac2201: "<strong>AC22.01 | Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système :</strong> Définition du plan de validation RF, PWM et télémétrie de la voiture RC.",
         ac2303: "<strong>AC23.03 | Diagnostiquer un dysfonctionnement dans un système :</strong> Analyse des signaux sur bus de communication et contrôle matériel sur carte embarquée.",
@@ -121,13 +121,13 @@ const translations = {
                 result: "Carte fabriquée et fonctionnelle permettant le pilotage différentiel des moteurs en PWM selon l'écart mesuré par les capteurs."
             },
             p2: {
-                context: "Réalisation d'une carte électronique dédiée au contrôle rapide de l'état de charge et de la tenue en tension de batteries.",
+                context: "Projet académique consistant à vérifier l'état de fonctionnement d'un dé électronique : une carte électronique générant aléatoirement un chiffre entre 1 et 6 et l'affichant sur un afficheur 7 segments.",
                 tech: [
-                    "<strong>Conception PCB :</strong> Création du schéma et routage sous KiCad avec ponts diviseurs de précision, protection contre l'inversion de polarité et indicateurs visuels à LED.",
-                    "<strong>Procédure d'essais (AC12.01) :</strong> Élaboration et exécution d'un protocole de mesure sur alimentation stabilisée et multimètre de laboratoire.",
-                    "<strong>Dossier industriel :</strong> Préparation complète des documents de fabrication et de contrôle."
+                    "<strong>Analyse fonctionnelle par blocs (AC12.01) :</strong> Étude séparée de chaque composant correspondant à une fonction (génération d'horloge, comptage, décodage 7 segments), puis validation du comportement global de la carte.",
+                    "<strong>Mesures & Signaux d'entrée/sortie (AC12.02) :</strong> Relevé et vérification des signaux logiques d'entrée/sortie sur chaque circuit intégré ainsi que contrôle visuel de l'affichage 7 segments.",
+                    "<strong>Diagnostic & Correction (AC12.03) :</strong> Localisation précise des dysfonctionnements pouvant survenir sur la carte, rédaction du bilan d'anomalies et mise en œuvre des actions correctives."
                 ],
-                result: "Validation des seuils de déclenchement et précision des mesures vérifiée sur banc d'essai."
+                result: "Identification méthodique des défauts matériels, validation complète de la séquence d'affichage de 1 à 6 et remise en conformité de la carte."
             },
             p3: {
                 context: "Conception d'un module d'acquisition analogique permettant de mesurer la température ambiante et de convertir le signal pour un traitement numérique.",
@@ -267,8 +267,8 @@ const translations = {
         p0_desc: "Ongoing hardware PCB design, wireless communication (2.4 GHz / Bluetooth), and embedded firmware development.",
         p1_title: "Line-Following Robot (KiCad)",
         p1_desc: "Schematic capture, PCB layout, and manufacturing file preparation for an autonomous line-following robot.",
-        p2_title: "Battery Tester (KiCad)",
-        p2_desc: "Board design and test execution to verify voltage measurements and hardware behavior.",
+        p2_title: "Electronic Dice (7-Segment Display)",
+        p2_desc: "Functional verification of an electronic board generating numbers 1 to 6 on a 7-segment display and fault diagnosis.",
         p3_title: "Temperature Sensor (KiCad)",
         p3_desc: "Thermal acquisition PCB routing and experimental validation of temperature readings.",
         p4_title: "STM32 Development in C/C++",
@@ -284,11 +284,11 @@ const translations = {
         comp_implanter: "Deploy / Integrate (Embedded Track) — Year 2 (Quality & Conformity)",
         ac1101: "<strong>AC11.01 | Produce a functional analysis of a simple system:</strong> Specifications and PWM motor control for the line-following robot.",
         ac1102: "<strong>AC11.02 | Build a prototype for hardware and/or software technical solutions:</strong> STM32 firmware prototyping in C/C++ and hardware interfacing.",
-        ac1103: "<strong>AC11.03 | Draft a manufacturing file from a design file:</strong> KiCad manufacturing output for the line-following robot, battery tester, and temperature sensor.",
+        ac1103: "<strong>AC11.03 | Draft a manufacturing file from a design file:</strong> KiCad manufacturing output for the line-following robot and temperature sensor.",
         ac2101: "<strong>AC21.01 | Propose technical solutions aligned with functional analysis:</strong> Selection of STM32 architecture, motor driver, buses, and 2.4 GHz RF / BLE links (RC car).",
         ac2102: "<strong>AC21.02 | De-risk selected technical solutions:</strong> Power sizing, signal-loss fail-safe protection, and subsystem validation.",
-        ac1201: "<strong>AC12.01 | Apply a test procedure:</strong> Testing and measurement validation on the battery tester and temperature sensor.",
-        ac1202: "<strong>AC12.02 | Identify a malfunction:</strong> STM32 target debugging, PCB layout checks, and oscilloscope signal measurements.",
+        ac1201: "<strong>AC12.01 | Apply a test procedure:</strong> Block-by-block and system-wide testing on the electronic dice and temperature sensor validation.",
+        ac1202: "<strong>AC12.02 | Identify a malfunction:</strong> Fault localization via IC input/output signal analysis on the electronic dice, STM32 debugging, and oscilloscope measurements.",
         ac1203: "<strong>AC12.03 | Describe a malfunction:</strong> Clear technical reporting of discrepancies and faults observed during testing.",
         ac2201: "<strong>AC22.01 | Identify tests and measurements to validate system operation:</strong> Defining the RF, PWM, and telemetry test plan for the RC vehicle.",
         ac2303: "<strong>AC23.03 | Diagnose a system malfunction:</strong> Communication bus signal analysis and hardware checks on embedded boards.",
@@ -319,13 +319,13 @@ const translations = {
                 result: "Manufactured and working PCB driving differential PWM motor control based on sensor feedback."
             },
             p2: {
-                context: "Design of a dedicated electronic board for rapid battery state-of-charge and voltage verification.",
+                context: "Academic project focused on verifying the operation of an electronic dice—a circuit board that generates a number between 1 and 6 and shows it on a 7-segment display.",
                 tech: [
-                    "<strong>PCB Design:</strong> Schematic and layout in KiCad featuring precision voltage dividers, reverse-polarity protection, and LED indicators.",
-                    "<strong>Test Procedure (AC12.01):</strong> Creation and execution of a benchtop measurement protocol using a lab power supply and multimeter.",
-                    "<strong>Manufacturing Files:</strong> Complete production and quality-check documentation."
+                    "<strong>Block-by-Block Analysis (AC12.01):</strong> Individual study of each IC corresponding to a specific function (clock generation, counting, 7-segment decoding), followed by full-board system verification.",
+                    "<strong>I/O Signal Measurements (AC12.02):</strong> Probing input and output logic signals on every chip and inspecting the 7-segment display output.",
+                    "<strong>Fault Diagnosis & Repair (AC12.03):</strong> Locating board malfunctions, documenting observed discrepancies, and implementing corrective fixes."
                 ],
-                result: "Threshold triggers and measurement accuracy validated on the test bench."
+                result: "Systematic localization of hardware faults, full validation of the 1-to-6 display sequence, and restoration of proper board operation."
             },
             p3: {
                 context: "Design of an analog acquisition module to measure ambient temperature and condition the signal for digital processing.",
@@ -465,8 +465,8 @@ const translations = {
         p0_desc: "PCBハードウェア設計、無線通信（2.4 GHz / Bluetooth）、組込みファームウェア開発を進行中。",
         p1_title: "ライントレースロボット (KiCad)",
         p1_desc: "自律走行ライントレースロボットの回路図作成、PCBルーティング、製造データ作成。",
-        p2_title: "バッテリーテスター (KiCad)",
-        p2_desc: "電圧測定およびハードウェア動作検証のための基板設計と試験実施。",
+        p2_title: "電子サイコロ（7セグメント表示器）",
+        p2_desc: "1〜6の数字を生成し7セグメント表示器に表示する電子基板の動作確認および故障診断。",
         p3_title: "温度センサー基板 (KiCad)",
         p3_desc: "温度計測用PCBの設計および測定値の実験的検証。",
         p4_title: "STM32 組込み開発 (C/C++)",
@@ -482,11 +482,11 @@ const translations = {
         comp_implanter: "実装・統合（ESEコース）— レベル B.U.T. 2（品質管理と適合性評価）",
         ac1101: "<strong>AC11.01 | 単純なシステムの機能分析：</strong> ライントレースロボットの仕様およびPWMモーター制御。",
         ac1102: "<strong>AC11.02 | ハードウェア／ソフトウェア技術解の試作実現：</strong> C/C++によるSTM32ファームウェアの試作およびハードウェア制御。",
-        ac1103: "<strong>AC11.03 | 設計資料からの製造資料作成：</strong> KiCad基板（ロボット、バッテリーテスター、温度センサー）の製造データ作成。",
+        ac1103: "<strong>AC11.03 | 設計資料からの製造資料作成：</strong> KiCad基板（ライントレースロボット、温度センサー）の製造データ作成。",
         ac2101: "<strong>AC21.01 | 機能分析に基づく技術解の提案：</strong> STM32構成、モータードライバ、2.4 GHz RF／BLE通信の選定（RCカー）。",
         ac2102: "<strong>AC21.02 | 採用した技術解のリスク低減：</strong> 電源設計、信号途絶時のフェイルセーフ実装、サブシステム単位での検証。",
-        ac1201: "<strong>AC12.01 | 試験手順の適用：</strong> バッテリーテスターおよび温度センサーの試験と測定値検証。",
-        ac1202: "<strong>AC12.02 | 不具合の特定：</strong> STM32実機デバッグ、PCBレイアウト確認、オシロスコープによる波形測定。",
+        ac1201: "<strong>AC12.01 | 試験手順の適用：</strong> 電子サイコロのブロック単位・全体試験および温度センサーの測定値検証。",
+        ac1202: "<strong>AC12.02 | 不具合の特定：</strong> 電子サイコロの各IC入出力信号解析による故障箇所特定、STM32実機デバッグ、オシロスコープ波形測定。",
         ac1203: "<strong>AC12.03 | 不具合の記述：</strong> 試験中に確認された異常や相違の技術的記録。",
         ac2201: "<strong>AC22.01 | システム動作を検証するための試験・測定項目の特定：</strong> RCカーのRF通信・PWM・テレメトリ検証計画の策定。",
         ac2303: "<strong>AC23.03 | システム内の不具合の診断：</strong> 通信バス信号の解析および組込み基板のハードウェア点検。",
@@ -517,13 +517,13 @@ const translations = {
                 result: "基板を製作し、センサー入力に応じたPWM制御による自律走行を達成しました。"
             },
             p2: {
-                context: "バッテリーの充電状態と電圧保持特性を迅速に確認するための専用検査基板の設計プロジェクトです。",
+                context: "1から6までの数字を生成し7セグメント表示器に表示する「電子サイコロ」基板の動作状態を検証する学校プロジェクトです。",
                 tech: [
-                    "<strong>PCB設計：</strong> 高精度分圧回路、逆接続保護回路、LEDインジケータを備えた基板をKiCadで設計。",
-                    "<strong>試験手順の適用 (AC12.01)：</strong> 安定化電源とマルチメータを用いた測定プロトコルの作成と評価試験の実施。",
-                    "<strong>製造資料：</strong> 製造および検査に必要な技術ドキュメント一式を作成。"
+                    "<strong>機能ブロック別の段階的検証 (AC12.01)：</strong> 各機能（クロック生成、カウンタ、7セグメントデコーダ）を担う部品を個別に解析した上で、基板全体の動作を統合検証。",
+                    "<strong>入出力信号の測定 (AC12.02)：</strong> 各ICの入出力ロジック信号の波形測定と7セグメント表示状態の確認。",
+                    "<strong>故障診断と是正対応 (AC12.03)：</strong> 基板上で発生し得る不具合箇所の特定、異常内容の記録、および修復に必要な対策の実施。"
                 ],
-                result: "ベンチテストにてしきい値動作と測定精度の妥当性を検証しました。"
+                result: "ハードウェア不具合の体系的な原因特定と、1〜6の表示シーケンスの正常動作を検証しました。"
             },
             p3: {
                 context: "周囲温度を測定し、デジタル処理向けに信号を調整するアナログ計測モジュールの設計プロジェクトです。",
@@ -663,8 +663,8 @@ const translations = {
         p0_desc: "正在推进PCB硬件设计、无线通信（2.4 GHz / Bluetooth）及嵌入式固件开发。",
         p1_title: "循迹机器人 (KiCad)",
         p1_desc: "自主循迹机器人的原理图设计、PCB布线及生产制造文件准备。",
-        p2_title: "电池测试仪 (KiCad)",
-        p2_desc: "电路板设计与测试执行，用于验证电压测量精度与硬件工作状态。",
+        p2_title: "电子骰子（七段数码管显示）",
+        p2_desc: "验证生成1至6数字并在七段数码管上显示的电子电路板工作状态及故障诊断。",
         p3_title: "温度传感器板 (KiCad)",
         p3_desc: "热采集PCB布线设计及温度测量数据的实验验证。",
         p4_title: "STM32 C/C++ 嵌入式开发",
@@ -680,11 +680,11 @@ const translations = {
         comp_implanter: "部署与集成（ESE方向）— B.U.T. 2 级（质量流程与符合性评估）",
         ac1101: "<strong>AC11.01 | 编写简单系统的功能分析：</strong> 循迹机器人的功能指标与PWM电机控制。",
         ac1102: "<strong>AC11.02 | 实现软硬件技术方案原型：</strong> 基于 C/C++ 的 STM32 固件原型开发与硬件接口控制。",
-        ac1103: "<strong>AC11.03 | 根据设计文件编写制造文件：</strong> 循迹机器人、电池测试仪与温度传感器KiCad电路板的制造文件准备。",
+        ac1103: "<strong>AC11.03 | 根据设计文件编写制造文件：</strong> 循迹机器人与温度传感器KiCad电路板的制造文件准备。",
         ac2101: "<strong>AC21.01 | 提出符合功能分析的技术方案：</strong> STM32 架构选型、电机驱动器及 2.4 GHz RF / BLE 无线链路设计（遥控车）。",
         ac2102: "<strong>AC21.02 | 降低所选技术方案的风险：</strong> 电源功率核算、信号丢失保护（Fail-safe）及子系统分步验证。",
-        ac1201: "<strong>AC12.01 | 执行测试流程：</strong> 电池测试仪与温度传感器的测试及测量数据验证。",
-        ac1202: "<strong>AC12.02 | 识别系统故障：</strong> STM32 目标板级调试、PCB 布线检查及示波器信号测量。",
+        ac1201: "<strong>AC12.01 | 执行测试流程：</strong> 电子骰子分模块与整体功能测试及温度传感器测量验证。",
+        ac1202: "<strong>AC12.02 | 识别系统故障：</strong> 通过分析电子骰子各芯片输入/输出信号定位故障，结合 STM32 调试与示波器波形测量。",
         ac1203: "<strong>AC12.03 | 描述系统故障：</strong> 清晰记录测试中发现的异常与偏差问题。",
         ac2201: "<strong>AC22.01 | 确定验证系统运行所需的测试与测量：</strong> 制定遥控车射频通信、PWM 控制及遥测验证方案。",
         ac2303: "<strong>AC23.03 | 诊断系统故障：</strong> 通信总线信号分析与嵌入式电路板硬件检测。",
@@ -715,13 +715,13 @@ const translations = {
                 result: "完成电路板制作与调试，实现根据传感器反馈的差速 PWM 电机循迹控制。"
             },
             p2: {
-                context: "设计专用电子检测板，用于快速评估电池荷电状态与带载电压表现。",
+                context: "课程实践项目，旨在验证电子骰子电路板的工作状态——该电路板可随机生成 1 至 6 之间的数字并通过七段数码管显示。",
                 tech: [
-                    "<strong>PCB设计：</strong> 使用 KiCad 设计包含精密分压电路、防反接保护及 LED 状态指示的电路板。",
-                    "<strong>测试流程执行 (AC12.01)：</strong> 制定并执行基于稳压电源与实验室万用表的测试方案。",
-                    "<strong>生产资料：</strong> 编制完整的制造与质量检验文档。"
+                    "<strong>分模块与整体功能分析 (AC12.01)：</strong> 针对对应不同功能（时钟脉冲、计数、七段译码）的元器件逐一独立分析，随后验证整板协同工作状态。",
+                    "<strong>芯片输入/输出信号测量 (AC12.02)：</strong> 检测每颗芯片的输入/输出逻辑信号，并核对七段数码管的实际显示效果。",
+                    "<strong>故障定位与修复 (AC12.03)：</strong> 精准定位电路板可能出现的各类故障，记录异常现象并实施相应的修复方案。"
                 ],
-                result: "在实验台上验证了阈值触发逻辑及电压测量精度。"
+                result: "系统定位并排除了硬件故障，完整验证了 1 至 6 的数码管显示逻辑并使电路板恢复正常工作。"
             },
             p3: {
                 context: "设计模拟信号采集模块，用于测量环境温度并将信号调理后供数字系统处理。",
