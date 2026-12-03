@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vie &amp; Passions — Romain Danlos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Romain Danlos</a>
+            <div class="nav-right">
+                <nav aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html#accueil" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="index.html#apropos" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="projets.html" data-i18n="nav_projects">Projets</a></li>
+                        <li><a href="passions.html" class="active-link" data-i18n="nav_life">Vie &amp; Passions</a></li>
+                        <li><a href="index.html#experiences" data-i18n="nav_exp">Expériences</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher">
+                    <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <select id="lang-select" aria-label="Choisir la langue">
+                        <option value="fr">🇫🇷 FR — Français</option>
+                        <option value="en">🇬🇧 EN — English</option>
+                        <option value="ja">🇯🇵 JA — 日本語 (自動翻訳)</option>
+                        <option value="zh">🇨🇳 ZH — 中文 (自动翻译)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
+    </header>
+
+    <!-- EN-TÊTE DE PAGE -->
+    <section>
+        <div class="container">
+            <div style="margin-bottom: 1.5rem;">
+                <a href="index.html" class="btn btn-secondary" data-i18n="btn_back_home">← Retour à l'accueil</a>
+            </div>
+
+            <span class="eyebrow" data-i18n="life_eyebrow">En dehors de l'ingénierie</span>
+            <h1 class="section-title" data-i18n="life_page_title">Voyages, Passions &amp; Vie étudiante</h1>
+            <p class="section-lead" data-i18n="life_page_lead">
+                Ce qui m'anime au quotidien au-delà de l'électronique et du code : découvrir de nouvelles cultures, le sport collectif, la boulangerie maison, le bivouac et l'engagement associatif.
+            </p>
+
+            <!-- 1. VOYAGES & OUVERTURE INTERNATIONALE -->
+            <h2 class="subsection-title" data-i18n="life_sec_travel">Voyages &amp; Ouverture internationale</h2>
+            <div class="grid-3" style="margin-bottom: 3.5rem;">
+                <!-- USA -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/voyage-usa.jpg" alt="Année d'échange à Mendon, Michigan" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/voyage-usa.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="travel_usa_meta">États-Unis • 2024–2025</div>
+                        <h3 data-i18n="travel_usa_title">Année d'échange — Mendon, Michigan</h3>
+                        <p data-i18n="travel_usa_desc">
+                            Immersion complète d'une année scolaire dans un lycée américain (Mendon High School). Une expérience déterminante qui m'a permis de devenir bilingue (anglais C1), de gagner en autonomie et de m'intégrer à une nouvelle culture.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Immersion</span>
+                            <span class="tag">Anglais C1</span>
+                            <span class="tag">Adaptabilité</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Japon -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/voyage-japon.webp" alt="Voyage au Japon" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/voyage-japon.webp</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="travel_jp_meta">Asie • Tokyo &amp; Osaka</div>
+                        <h3 data-i18n="travel_jp_title">Voyage au Japon</h3>
+                        <p data-i18n="travel_jp_desc">
+                            Découverte du Japon en autonomie entre Tokyo et Osaka : culture urbaine et traditionnelle, gastronomie locale, exploration des quartiers technologiques et ouverture vers une possible expérience professionnelle à l'international.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Tokyo</span>
+                            <span class="tag">Osaka</span>
+                            <span class="tag">Découverte</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Interrail Europe -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/voyage-interrail.jpg" alt="Voyage Interrail en Europe" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/voyage-interrail.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="travel_eu_meta">Europe Centrale • Interrail</div>
+                        <h3 data-i18n="travel_eu_title">Itinéraire Interrail : Slovénie, Autriche &amp; Allemagne</h3>
+                        <p data-i18n="travel_eu_desc">
+                            Voyage itinérant en train à travers l'Europe centrale : organisation des étapes, découverte des paysages alpins de Slovénie et d'Autriche, et immersion culturelle dans les villes allemandes.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Slovénie</span>
+                            <span class="tag">Autriche</span>
+                            <span class="tag">Allemagne</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 2. PASSIONS & CENTRES D'INTÉRÊT -->
+            <h2 class="subsection-title" data-i18n="life_sec_hobbies">Passions &amp; Savoir-faire</h2>
+            <div class="grid-2-fixed" style="margin-bottom: 3.5rem;">
+                <!-- Basketball -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/passion-basket.jpg" alt="Basketball" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/passion-basket.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="hobby_basket_meta">Sport &amp; Esprit d'équipe</div>
+                        <h3 data-i18n="hobby_basket_title">Basketball</h3>
+                        <p data-i18n="hobby_basket_desc">
+                            Pratique régulière du basketball (notamment en format 3x3 et matchs pickup, y compris lors de mes déplacements à l'étranger). Un sport qui développe la vision du jeu, l'esprit collectif et la persévérance.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">3x3</span>
+                            <span class="tag">Collectif</span>
+                            <span class="tag">Compétition</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Cuisine, Pâtisserie & Pizza -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/passion-cuisine.jpg" alt="Boulangerie, pâtisserie et pizzas maison" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/passion-cuisine.jpg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="hobby_cook_meta">Gastronomie &amp; Précision</div>
+                        <h3 data-i18n="hobby_cook_title">Cuisine, Pâtisserie &amp; Pizzas maison</h3>
+                        <p data-i18n="hobby_cook_desc">
+                            Passionné par la boulangerie et la pâtisserie maison : réalisation de pains, baguettes, brioches et pâtes à pizza. J'aime l'aspect presque scientifique du dosage, des taux d'hydratation et des temps de fermentation.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Boulangerie</span>
+                            <span class="tag">Pâtisserie</span>
+                            <span class="tag">Pizza maison</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Bivouac & Trek -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/passion-bivouac.jpeg" alt="Bivouac et trek en pleine nature" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/passion-bivouac.jpeg</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="hobby_trek_meta">Plein air &amp; Autonomie</div>
+                        <h3 data-i18n="hobby_trek_title">Bivouac &amp; Trek</h3>
+                        <p data-i18n="hobby_trek_desc">
+                            Randonnées itinérantes et nuits en bivouac en pleine nature : préparation de l'itinéraire, gestion du matériel en autonomie, endurance et déconnexion loin du quotidien.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Bivouac</span>
+                            <span class="tag">Trek</span>
+                            <span class="tag">Autonomie</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Aéronautique / BIA -->
+                <article class="card project-card">
+                    <div class="project-media">
+                        <img src="assets/images/passion-bia.webp" alt="Aéronautique et BIA" onerror="this.style.display='none'" />
+                        <div class="project-media-fallback">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <span>assets/images/passion-bia.webp</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="exp-meta" data-i18n="hobby_bia_meta">Aéronautique • Diplôme</div>
+                        <h3 data-i18n="hobby_bia_title">Aéronautique &amp; Titulaire du BIA</h3>
+                        <p data-i18n="hobby_bia_desc">
+                            Titulaire du Brevet d'Initiation Aéronautique (BIA). Intérêt marqué pour l'aérodynamique, la météorologie, la navigation et les systèmes embarqués critiques utilisés dans l'aviation.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">BIA</span>
+                            <span class="tag">Aéronautique</span>
+                            <span class="tag">Navigation</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 3. ENGAGEMENT ÉTUDIANT -->
+            <h2 class="subsection-title" data-i18n="life_sec_assoc">Engagement étudiant</h2>
+            <div class="featured-preview">
+                <div class="preview-media">
+                    <img src="assets/images/bde-geii.jpg" alt="Engagement au BDE GEII" onerror="this.style.display='none'" />
+                    <div class="project-media-fallback">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                        <span>assets/images/bde-geii.jpg</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="exp-meta" data-i18n="assoc_bde_meta">IUT de Montpellier • Vie associative</div>
+                    <h3 style="font-size: 1.35rem; margin-bottom: 0.65rem;" data-i18n="assoc_bde_title">Membre actif du BDE GEII</h3>
+                    <p style="color: var(--ink); line-height: 1.7; margin-bottom: 1rem;" data-i18n="assoc_bde_desc">
+                        Investi au sein du Bureau des Étudiants (BDE) du département GEII à l'IUT de Montpellier : participation à l'organisation d'événements étudiants, accueil et intégration des nouvelles promotions, et animation de la vie de campus. Une expérience enrichissante en gestion d'équipe, logistique et communication.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Organisation</span>
+                        <span class="tag">Cohésion</span>
+                        <span class="tag">Vie de campus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footer_text">Romain Danlos — Portfolio BUT GEII</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+</body>
+</html>
