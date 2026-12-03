@@ -846,3 +846,24 @@ footer {
 .modal-badges .category-pill {
     margin: 0;
 }
+
+
+.subsection-title {
+    font-size: 1.35rem;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.grid-2-fixed {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 700px) {
+    .grid-2-fixed {
+        grid-template-columns: 1fr;
+    }
+}
