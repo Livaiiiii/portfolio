@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À propos — Romain Danlos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Romain Danlos</a>
+            <div class="nav-right">
+                <nav aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="apropos.html" class="active-link" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="projets.html" data-i18n="nav_projects">Projets</a></li>
+                        <li><a href="passions.html" data-i18n="nav_life">Vie &amp; Passions</a></li>
+                        <li><a href="experiences.html" data-i18n="nav_exp">Expériences</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher">
+                    <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <select id="lang-select" aria-label="Choisir la langue">
+                        <option value="fr">🇫🇷 FR — Français</option>
+                        <option value="en">🇬🇧 EN — English</option>
+                        <option value="ja">🇯🇵 JA — 日本語 (自動翻訳)</option>
+                        <option value="zh">🇨🇳 ZH — 中文 (自动翻译)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div style="margin-bottom: 1.5rem;">
+                <a href="index.html" class="btn btn-secondary" data-i18n="btn_back_home">← Retour à l'accueil</a>
+            </div>
+
+            <span class="eyebrow" data-i18n="about_eyebrow">Profil &amp; Vision</span>
+            <h1 class="section-title" data-i18n="about_title">À propos</h1>
+            <p class="section-lead" data-i18n="about_lead">
+                Mon approche technique, mes motivations d'ingénierie, mon parcours personnel et mon curriculum vitae.
+            </p>
+
+            <!-- 3 PILIERS : TECHNIQUE / MOTIVATIONS / PERSONNEL -->
+            <div class="grid-3" style="margin-bottom: 3rem;">
+                <!-- 1. ASPECT TECHNIQUE -->
+                <article class="card">
+                    <div class="exp-meta" data-i18n="about_pillar1_meta">01 • Ingénierie &amp; Savoir-faire</div>
+                    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;" data-i18n="about_pillar1_title">Aspect technique</h2>
+                    <p style="margin-bottom: 0.85rem;" data-i18n="about_pillar1_p1">
+                        Actuellement étudiant en BUT Génie Électrique et Informatique Industrielle (GEII) à l'IUT de Montpellier, je me spécialise en électronique et systèmes embarqués. J'aborde chaque système de façon globale, en reliant le matériel et le logiciel.
+                    </p>
+                    <p style="margin-bottom: 0;" data-i18n="about_pillar1_p2">
+                        De l'analyse fonctionnelle et la conception de cartes sous KiCad jusqu'à la programmation de microcontrôleurs STM32 en C/C++, l'intégration de liaisons sans fil (RF 2.4 GHz, Bluetooth) et la validation sur oscilloscope, j'accorde une importance particulière à la rigueur des tests et à la fiabilité.
+                    </p>
+                </article>
+
+                <!-- 2. MES MOTIVATIONS -->
+                <article class="card">
+                    <div class="exp-meta" data-i18n="about_pillar2_meta">02 • Ambition &amp; Objectifs</div>
+                    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;" data-i18n="about_pillar2_title">Mes motivations</h2>
+                    <p style="margin-bottom: 0.85rem;" data-i18n="about_pillar2_p1">
+                        Ce qui me motive avant tout, c'est de comprendre comment fonctionne un système dans ses moindres détails et de transformer une idée ou un cahier des charges en un prototype concret, mesurable et fonctionnel.
+                    </p>
+                    <p style="margin-bottom: 0;" data-i18n="about_pillar2_p2">
+                        Curieux et tourné vers l'international, je souhaite mettre mes compétences en électronique et systèmes embarqués au service d'équipes techniques à l'étranger dès mai 2027, et poursuivre ensuite vers une formation d'ingénieur orientée systèmes complexes et ouverture internationale.
+                    </p>
+                </article>
+
+                <!-- 3. ASPECT PERSONNEL -->
+                <article class="card">
+                    <div class="exp-meta" data-i18n="about_pillar3_meta">03 • Parcours humain &amp; Ouverture</div>
+                    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;" data-i18n="about_pillar3_title">Approche personnelle</h2>
+                    <p style="margin-bottom: 0.85rem;" data-i18n="about_pillar3_p1">
+                        Mon année d'échange scolaire dans un lycée américain (Mendon High School, Michigan) a profondément façonné ma personnalité : elle m'a appris à m'adapter rapidement à un nouvel environnement, à gagner en autonomie et à communiquer couramment en anglais (niveau C1).
+                    </p>
+                    <p style="margin-bottom: 0;" data-i18n="about_pillar3_p2">
+                        En dehors des cours, je m'investis dans la vie étudiante au sein du BDE GEII, je développe des applications mobiles et mods par passion, et je cultive le goût de l'effort et de la précision à travers le basketball, le bivouac et la boulangerie maison.
+                    </p>
+                </article>
+            </div>
+
+            <!-- PARCOURS ACADÉMIQUE, COMPÉTENCES & CV -->
+            <h2 class="subsection-title" data-i18n="about_details_heading">Formation, Compétences &amp; Curriculum Vitae</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3 data-i18n="about_edu_title">Parcours académique</h3>
+                    <ul class="clean-list">
+                        <li data-i18n="about_but"><strong>BUT GEII — IUT de Montpellier :</strong> Parcours Électronique et systèmes embarqués.</li>
+                        <li data-i18n="about_usa"><strong>Année d'échange (2024–2025) :</strong> Mendon High School, Michigan (USA) — Anglais courant (C1).</li>
+                        <li data-i18n="about_bac"><strong>Baccalauréat &amp; Certifications :</strong> Spécialités Mathématiques &amp; Sciences de l'Ingénieur, titulaire du BIA.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="about_skills_title">Compétences techniques</h3>
+                    <ul class="clean-list">
+                        <li data-i18n="about_skill_elec"><strong>Électronique &amp; CAO :</strong> Schématique et routage PCB (KiCad), simulation analogique et logique (VHDL, Quartus).</li>
+                        <li data-i18n="about_skill_emb"><strong>Systèmes embarqués :</strong> Programmation microcontrôleurs STM32 en C/C++, bus de communication, tests et mesures.</li>
+                        <li data-i18n="about_skill_soft"><strong>Développement logiciel :</strong> Applications mobiles (Flutter/Dart), développement Kotlin/Java et scripts.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 data-i18n="about_cv_title">CV &amp; Objectif</h3>
+                    <p data-i18n="about_cv_desc">
+                        Retrouvez le détail de ma formation, mes projets techniques et mes expériences. Choisissez la version du CV à télécharger :
+                    </p>
+                    <button type="button" id="toggle-cv-choice" class="btn btn-primary" data-i18n="btn_dl_cv">Télécharger le CV (PDF)</button>
+
+                    <div id="cv-choice-box" class="cv-choice-box hidden" role="region" aria-label="Choix de la langue du CV">
+                        <span class="cv-choice-title" data-i18n="cv_choose_prompt">Quelle version du CV souhaitez-vous télécharger ?</span>
+                        <div class="cv-choice-buttons">
+                            <a href="assets/cv-romain-danlos-fr.pdf" class="btn btn-primary btn-sm" download data-i18n="cv_btn_fr">🇫🇷 CV Français</a>
+                            <a href="assets/cv-romain-danlos-en.pdf" class="btn btn-secondary btn-sm" download data-i18n="cv_btn_en">🇬🇧 CV Anglais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <a href="projets.html" class="btn btn-primary" data-i18n="btn_all_projects">Explorer mes projets</a>
+                <a href="passions.html" class="btn btn-secondary" data-i18n="btn_discover_life">Découvrir mes voyages &amp; passions →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footer_text">Romain Danlos — Portfolio BUT GEII</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+</body>
+</html>
