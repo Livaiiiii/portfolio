@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Romain Danlos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Romain Danlos</a>
+            <div class="nav-right">
+                <nav aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="apropos.html" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="projets.html" data-i18n="nav_projects">Projets</a></li>
+                        <li><a href="passions.html" data-i18n="nav_life">Vie &amp; Passions</a></li>
+                        <li><a href="experiences.html" data-i18n="nav_exp">Expériences</a></li>
+                        <li><a href="contact.html" class="active-link" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="lang-switcher">
+                    <svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <select id="lang-select" aria-label="Choisir la langue">
+                        <option value="fr">🇫🇷 FR — Français</option>
+                        <option value="en">🇬🇧 EN — English</option>
+                        <option value="ja">🇯🇵 JA — 日本語 (自動翻訳)</option>
+                        <option value="zh">🇨🇳 ZH — 中文 (自动翻译)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div style="margin-bottom: 1.5rem;">
+                <a href="index.html" class="btn btn-secondary" data-i18n="btn_back_home">← Retour à l'accueil</a>
+            </div>
+
+            <span class="eyebrow" data-i18n="contact_eyebrow">Échanges &amp; Opportunités</span>
+            <h1 class="section-title" data-i18n="contact_title">Contact</h1>
+            <p class="section-lead" data-i18n="contact_lead">
+                Échangeons autour d'un projet, d'un stage à l'international ou d'une collaboration technique.
+            </p>
+
+            <!-- COORDONNÉES DIRECTES -->
+            <div class="grid-2-fixed" style="margin-bottom: 3rem;">
+                <div class="card">
+                    <div class="contact-label" data-i18n="contact_mail_label">Email &amp; Messagerie</div>
+                    <p style="font-weight: 600; color: var(--ink); font-size: 1.05rem; margin-bottom: 0.5rem;">
+                        romain.danlos@gmail.com
+                    </p>
+                    <p style="margin-bottom: 1.25rem;" data-i18n="contact_mail_desc">
+                        Pour toute proposition de stage, question technique ou demande de dossier complet, n'hésitez pas à m'écrire par email ou sur WhatsApp.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                        <a href="mailto:romain.danlos@gmail.com" class="btn btn-primary" data-i18n="contact_mail_btn">Envoyer un mail</a>
+                        <a href="https://wa.me/33673871005" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="contact_wa_btn">Discuter sur WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="contact-label" data-i18n="contact_social_label">Réseau professionnel</div>
+                    <p style="font-weight: 600; color: var(--ink); font-size: 1.05rem; margin-bottom: 0.5rem;">
+                        LinkedIn — Romain Danlos
+                    </p>
+                    <p style="margin-bottom: 1.25rem;" data-i18n="contact_social_desc">
+                        Retrouvez mon actualité académique, mes réalisations techniques et connectons-nous sur LinkedIn.
+                    </p>
+                    <a href="https://www.linkedin.com/in/romain-danlos-85a8272bb" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contact_li_btn">Voir mon profil LinkedIn</a>
+                </div>
+            </div>
+
+            <!-- INFORMATIONS PRATIQUES & SUJETS D'ÉCHANGE -->
+            <h2 class="subsection-title" data-i18n="contact_topics_title">Informations pratiques</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="exp-meta" data-i18n="contact_info1_meta">Localisation &amp; Mobilité</div>
+                    <h3 data-i18n="contact_info1_title">Montpellier &amp; International</h3>
+                    <p data-i18n="contact_info1_desc">
+                        Basé à Montpellier (France) dans le cadre de mon BUT GEII, et mobile à l'international (Asie, Amérique du Nord, Europe) pour mon stage à partir de mai 2027.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="exp-meta" data-i18n="contact_info2_meta">Communication</div>
+                    <h3 data-i18n="contact_info2_title">Langues de travail</h3>
+                    <p data-i18n="contact_info2_desc">
+                        Échanges possibles en français (langue maternelle) et en anglais courant (niveau C1 certifié par une année d'études aux États-Unis).
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="exp-meta" data-i18n="contact_info3_meta">Documents</div>
+                    <h3 data-i18n="contact_info3_title">Curriculum Vitae</h3>
+                    <p style="margin-bottom: 1rem;" data-i18n="contact_info3_desc">
+                        Vous pouvez télécharger directement mon CV en français ou en anglais depuis la page À propos.
+                    </p>
+                    <a href="apropos.html" class="btn btn-secondary btn-sm" data-i18n="contact_info3_btn">Accéder aux CV →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-i18n="footer_text">Romain Danlos — Portfolio BUT GEII</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+</body>
+</html>
