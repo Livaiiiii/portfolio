@@ -40,22 +40,37 @@
         <div id="auto-translate-banner" class="auto-translate-banner hidden" data-i18n="auto_notice"></div>
     </header>
 
-    <!-- ACCUEIL -->
+    <!-- ACCUEIL AVEC PHOTO -->
     <section class="hero">
         <div class="container">
-            <span class="eyebrow" data-i18n="hero_eyebrow">BUT GEII — Électronique &amp; Systèmes Embarqués</span>
-            <h1 data-i18n="hero_title">Concevoir et valider des systèmes matériels et logiciels fiables.</h1>
-            <p data-i18n="hero_desc">
-                Étudiant en BUT GEII à l'IUT de Montpellier, je m'intéresse à la conception de cartes électroniques, au développement embarqué sur microcontrôleurs et à la création d'outils logiciels.
-            </p>
-            <div class="domain-pills">
-                <span class="domain-pill" data-i18n="pill_elec">Électronique</span>
-                <span class="domain-pill" data-i18n="pill_emb">Systèmes Embarqués</span>
-                <span class="domain-pill" data-i18n="pill_soft">Développement Logiciel</span>
-            </div>
-            <div class="cta-group">
-                <a href="projets.html" class="btn btn-primary" data-i18n="btn_all_projects">Explorer mes projets</a>
-                <a href="apropos.html" class="btn btn-secondary" data-i18n="btn_discover_about">En savoir plus sur mon profil</a>
+            <div class="hero-split">
+                <div>
+                    <span class="eyebrow" data-i18n="hero_eyebrow">BUT GEII — Électronique &amp; Systèmes Embarqués</span>
+                    <h1 data-i18n="hero_title">Concevoir et valider des systèmes matériels et logiciels fiables.</h1>
+                    <p data-i18n="hero_desc">
+                        Étudiant en BUT GEII à l'IUT de Montpellier, je m'intéresse à la conception de cartes électroniques, au développement embarqué sur microcontrôleurs et à la création d'outils logiciels.
+                    </p>
+                    <div class="domain-pills">
+                        <span class="domain-pill" data-i18n="pill_elec">Électronique</span>
+                        <span class="domain-pill" data-i18n="pill_emb">Systèmes Embarqués</span>
+                        <span class="domain-pill" data-i18n="pill_soft">Développement Logiciel</span>
+                    </div>
+                    <div class="cta-group">
+                        <a href="projets.html" class="btn btn-primary" data-i18n="btn_all_projects">Explorer mes projets</a>
+                        <a href="apropos.html" class="btn btn-secondary" data-i18n="btn_discover_about">En savoir plus sur mon profil</a>
+                    </div>
+                </div>
+
+                <div class="hero-photo-frame">
+                    <img src="assets/images/portrait.jpg" alt="Portrait de Romain Danlos" onerror="this.style.display='none'" />
+                    <div class="hero-photo-fallback">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <span>assets/images/portrait.jpg</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -94,13 +109,17 @@
                     <p style="color: var(--ink); line-height: 1.65; margin-bottom: 1rem;" data-i18n="feat_proj_desc">
                         Développement en cours d'un châssis radiocommandé et de sa télécommande associée : conception de circuits imprimés, liaison sans fil (2.4 GHz / Bluetooth) et firmware microcontrôleur pour le pilotage et les essais.
                     </p>
-                    <div class="tags" style="margin-bottom: 1.25rem;">
+                    <div class="tags">
                         <span class="tag">PCB</span>
                         <span class="tag">Sans fil</span>
                         <span class="tag">Embarqué</span>
                     </div>
-                    <a href="projets.html" class="btn btn-primary" data-i18n="btn_see_all_projects">Voir tous mes projets &amp; compétences →</a>
                 </div>
+            </div>
+
+            <!-- BOUTON DÉPLACÉ EN DESSOUS DU PROJET -->
+            <div class="section-actions-below">
+                <a href="projets.html" class="btn btn-primary" data-i18n="btn_see_all_projects">Voir tous mes projets &amp; compétences →</a>
             </div>
         </div>
     </section>
@@ -113,7 +132,7 @@
                 Accédez directement aux différentes sections pour découvrir mon parcours, mes réalisations et mes objectifs.
             </p>
 
-            <div class="grid-2-fixed">
+            <div class="grid-3">
                 <div class="card">
                     <div class="exp-meta" data-i18n="home_card_about_meta">Profil • Technique &amp; Motivations</div>
                     <h3 data-i18n="nav_about">À propos</h3>
@@ -127,7 +146,7 @@
                     <div class="exp-meta" data-i18n="home_card_exp_meta">Stage Mai 2027 • Terrain</div>
                     <h3 data-i18n="nav_exp">Expériences</h3>
                     <p data-i18n="home_card_exp_desc">
-                        Consultez ma recherche de stage technique à l'international à partir de mai 2027 ainsi que mes expériences professionnelles.
+                        Consultez mon projet de stage technique à partir de mai 2027 (avec un souhait d'ouverture à l'international) ainsi que mes expériences de terrain.
                     </p>
                     <a href="experiences.html" class="btn btn-secondary" data-i18n="home_card_exp_btn">Voir mes expériences →</a>
                 </div>
@@ -139,15 +158,6 @@
                         Mon année d'échange aux États-Unis, mes voyages au Japon et en Europe, le basketball, la boulangerie maison, le bivouac et le BDE GEII.
                     </p>
                     <a href="passions.html" class="btn btn-secondary" data-i18n="home_card_life_btn">Explorer mes passions →</a>
-                </div>
-
-                <div class="card">
-                    <div class="exp-meta" data-i18n="home_card_contact_meta">Stage • Projets &amp; Échanges</div>
-                    <h3 data-i18n="nav_contact">Contact</h3>
-                    <p data-i18n="home_card_contact_desc">
-                        Vous souhaitez échanger au sujet d'une opportunité de stage international, d'un projet technique ou d'une collaboration ?
-                    </p>
-                    <a href="contact.html" class="btn btn-primary" data-i18n="btn_contact">Me contacter</a>
                 </div>
             </div>
         </div>
