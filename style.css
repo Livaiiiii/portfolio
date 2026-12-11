@@ -40,10 +40,11 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(33, 37, 41, 0.96);
-    backdrop-filter: blur(8px);
-    color: #fff;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: var(--ink);
+    border-bottom: 1px solid var(--border);
 }
 
 .nav-container {
@@ -61,7 +62,7 @@ header {
     font-weight: 700;
     font-size: 1.15rem;
     letter-spacing: -0.01em;
-    color: #fff;
+    color: var(--ink);
     text-decoration: none;
     white-space: nowrap;
 }
@@ -81,16 +82,23 @@ nav ul {
 }
 
 nav a {
-    color: #e9ecef;
+    color: var(--muted);
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 500;
-    transition: color 0.2s;
+    padding: 0.3rem 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
 }
 
-nav a:hover,
+nav a:hover {
+    color: var(--accent);
+}
+
 nav a.active-link {
-    color: #7cc4fa;
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    font-weight: 600;
 }
 
 /* Sélecteur de langue avec icône */
@@ -98,8 +106,8 @@ nav a.active-link {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    background: #343a40;
-    border: 1px solid #495057;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 6px;
     padding: 0.25rem 0.55rem;
 }
@@ -107,14 +115,14 @@ nav a.active-link {
 .lang-icon {
     width: 16px;
     height: 16px;
-    color: #adb5bd;
+    color: var(--muted);
     flex-shrink: 0;
 }
 
 .lang-switcher select,
 #lang-select {
     background: transparent;
-    color: #fff;
+    color: var(--ink);
     border: none;
     padding: 0.15rem 0.2rem;
     font-size: 0.85rem;
@@ -125,8 +133,8 @@ nav a.active-link {
 
 .lang-switcher select option,
 #lang-select option {
-    background: #212529;
-    color: #fff;
+    background: var(--surface);
+    color: var(--ink);
 }
 
 .auto-translate-banner {
