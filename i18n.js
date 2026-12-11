@@ -119,7 +119,7 @@ const translations = {
 
         btn_back_home: "← Retour à l'accueil",
         projects_page_title: "Tous mes Projets & Compétences",
-        projects_page_lead: "Ensemble de mes projets scolaires et personnels en électronique, systèmes embarqués et développement logiciel, associés aux apprentissages critiques de BUT GEII (Parcours ESE).",
+        projects_page_lead: "Ensemble de mes projets scolaires et personnels en électronique, systèmes embarqués et développement logiciel. Cliquez sur un projet pour afficher son détail technique et les compétences mobilisées.",
         filter_all: "Tous",
         filter_school: "Projets scolaires",
         filter_personal: "Projets personnels",
@@ -137,73 +137,77 @@ const translations = {
         p5_desc: "Application mobile pour organiser et retrouver facilement ses vêtements au quotidien.",
         p6_title: "Modding Minecraft en Kotlin",
         p6_desc: "Développement de fonctionnalités personnalisées, tests et résolution d'erreurs d'exécution.",
-        matrix_title: "Associer projets scolaires aux compétences (BUT 1 & BUT 2 GEII — Parcours ESE)",
-        comp_concevoir: "Concevoir — Niveau B.U.T. 1 & B.U.T. 2 (Fiabiliser les solutions)",
-        comp_verifier: "Vérifier — Niveau B.U.T. 1 & B.U.T. 2 (Protocole de tests)",
-        comp_maintenir: "Maintenir — Niveau B.U.T. 2 (Diagnostic & Maintenance)",
-        comp_implanter: "Implanter (Parcours ESE) — Niveau B.U.T. 2 (Démarche qualité)",
-        ac1101: "<strong>AC11.01 | Produire une analyse fonctionnelle d'un système simple :</strong> Spécifications et commande moteur (PWM) du robot suiveur de ligne.",
-        ac1102: "<strong>AC11.02 | Réaliser un prototype pour des solutions techniques matériel et/ou logiciel :</strong> Prototypage de firmware STM32 en C/C++ et interfaçage matériel.",
-        ac1103: "<strong>AC11.03 | Rédiger un dossier de fabrication à partir d'un dossier de conception :</strong> Préparation des fichiers de fabrication KiCad (robot suiveur de ligne, capteur de température).",
-        ac2101: "<strong>AC21.01 | Proposer des solutions techniques liées à l'analyse fonctionnelle :</strong> Choix de l'architecture STM32, du driver moteur, des bus et des liaisons RF 2.4 GHz / BLE (voiture RC).",
-        ac2102: "<strong>AC21.02 | Dérisquer les solutions techniques retenues :</strong> Dimensionnement électrique, protection contre les pertes de signal (fail-safe) et validation par sous-ensembles.",
-        ac1201: "<strong>AC12.01 | Appliquer une procédure d'essais :</strong> Tests bloc par bloc et global sur le dé électronique et validation du capteur de température.",
-        ac1202: "<strong>AC12.02 | Identifier un dysfonctionnement :</strong> Localisation de pannes par analyse des signaux d'entrée/sortie sur le dé électronique, débogage STM32 et mesures à l'oscilloscope.",
-        ac1203: "<strong>AC12.03 | Décrire un dysfonctionnement :</strong> Documentation claire des écarts et anomalies relevés lors des essais.",
-        ac2201: "<strong>AC22.01 | Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système :</strong> Définition du plan de validation RF, PWM et télémétrie de la voiture RC.",
-        ac2303: "<strong>AC23.03 | Diagnostiquer un dysfonctionnement dans un système :</strong> Analyse des signaux sur bus de communication et contrôle matériel sur carte embarquée.",
-        ac2304: "<strong>AC23.04 | Identifier la cause racine du dysfonctionnement :</strong> Isolation des pannes matérielles/logicielles via débogueur matériel et oscilloscope sur cible STM32.",
-        ac2401: "<strong>AC24.01ESE | Appliquer une procédure de fabrication pour implanter les composants matériels et/ou logiciels :</strong> Assemblage des cartes PCB et flashage du firmware embarqué selon le dossier de fabrication.",
-        ac2402: "<strong>AC24.02ESE | Évaluer la conformité du système :</strong> Vérification électrique et fonctionnelle des cartes réalisées par rapport aux schémas et spécifications.",
         card_click_more: "Cliquer pour plus de détails →",
         modal_sec_context: "Contexte & Objectifs",
         modal_sec_tech: "Réalisations techniques",
         modal_sec_result: "Résultats & Validation",
+        modal_sec_comp: "Compétences BUT GEII mobilisées",
         project_details: {
             p0: {
                 context: "Projet académique de BUT 2 GEII visant à concevoir et fiabiliser un véhicule radiocommandé et sa télécommande dédiée, en reliant conception électronique, radiofréquence et développement embarqué.",
                 tech: [
-                    "<strong>Architecture & Dérisquage (AC21.01, AC21.02) :</strong> Choix des composants (STM32, driver pont en H, servomoteur), dimensionnement des étages d'alimentation et mise en place d'un fail-safe en cas de perte de signal.",
+                    "<strong>Architecture & Dérisquage :</strong> Choix des composants (STM32, driver pont en H, servomoteur), dimensionnement des étages d'alimentation et mise en place d'un fail-safe en cas de perte de signal.",
                     "<strong>Communication sans fil :</strong> Intégration d'une double liaison RF 2.4 GHz (pilotage longue portée) et Bluetooth (télémétrie et diagnostic) avec voyants d'état dédiés.",
-                    "<strong>Protocole de validation & Implantation (AC22.01, AC24.01ESE, AC24.02ESE) :</strong> Définition des essais fonctionnels, implantation des composants sur PCB, flashage du firmware C/C++ et vérification de conformité."
+                    "<strong>Protocole de validation & Implantation :</strong> Définition des essais fonctionnels, implantation des composants sur PCB, flashage du firmware C/C++ et vérification de conformité."
                 ],
-                result: "Schémas électriques et routage PCB finalisés ; implantation matérielle et validation des communications sans fil en cours."
+                result: "Schémas électriques et routage PCB finalisés ; implantation matérielle et validation des communications sans fil en cours.",
+                competencies: [
+                    "<strong>Concevoir (AC21.01, AC21.02) :</strong> Proposer et dérisquer les solutions techniques (STM32, pont en H, RF 2.4 GHz / BLE, fail-safe).",
+                    "<strong>Vérifier (AC22.01) :</strong> Identifier les tests et mesures de validation (RF, PWM, télémétrie).",
+                    "<strong>Implanter ESE (AC24.01ESE, AC24.02ESE) :</strong> Appliquer la procédure d'implantation PCB/firmware et évaluer la conformité."
+                ]
             },
             p1: {
                 context: "Projet académique de 1re année de BUT GEII consistant à concevoir l'électronique embarquée d'un robot autonome capable de suivre un tracé au sol.",
                 tech: [
-                    "<strong>Analyse fonctionnelle (AC11.01) :</strong> Définition du cahier des charges, dimensionnement des capteurs optiques infrarouges et de l'étage de puissance moteur.",
+                    "<strong>Analyse fonctionnelle :</strong> Définition du cahier des charges, dimensionnement des capteurs optiques infrarouges et de l'étage de puissance moteur.",
                     "<strong>CAO Électronique :</strong> Saisie du schéma électrique et routage du circuit imprimé sous KiCad en respectant les contraintes de largeur de pistes et de plan de masse.",
-                    "<strong>Dossier de fabrication (AC11.03) :</strong> Génération des fichiers Gerber, perçage et nomenclature (BOM) prêts pour la mise en production."
+                    "<strong>Dossier de fabrication :</strong> Génération des fichiers Gerber, perçage et nomenclature (BOM) prêts pour la mise en production."
                 ],
-                result: "Carte fabriquée et fonctionnelle permettant le pilotage différentiel des moteurs en PWM selon l'écart mesuré par les capteurs."
+                result: "Carte fabriquée et fonctionnelle permettant le pilotage différentiel des moteurs en PWM selon l'écart mesuré par les capteurs.",
+                competencies: [
+                    "<strong>Concevoir (AC11.01) :</strong> Produire l'analyse fonctionnelle du système et de la commande moteur PWM.",
+                    "<strong>Concevoir (AC11.03) :</strong> Rédiger le dossier de fabrication KiCad complet (Gerber, perçage, BOM)."
+                ]
             },
             p2: {
                 context: "Projet académique consistant à vérifier l'état de fonctionnement d'un dé électronique : une carte électronique générant aléatoirement un chiffre entre 1 et 6 et l'affichant sur un afficheur 7 segments.",
                 tech: [
-                    "<strong>Analyse fonctionnelle par blocs (AC12.01) :</strong> Étude séparée de chaque composant correspondant à une fonction (génération d'horloge, comptage, décodage 7 segments), puis validation du comportement global de la carte.",
-                    "<strong>Mesures & Signaux d'entrée/sortie (AC12.02) :</strong> Relevé et vérification des signaux logiques d'entrée/sortie sur chaque circuit intégré ainsi que contrôle visuel de l'affichage 7 segments.",
-                    "<strong>Diagnostic & Correction (AC12.03) :</strong> Localisation précise des dysfonctionnements pouvant survenir sur la carte, rédaction du bilan d'anomalies et mise en œuvre des actions correctives."
+                    "<strong>Analyse fonctionnelle par blocs :</strong> Étude séparée de chaque composant correspondant à une fonction (génération d'horloge, comptage, décodage 7 segments), puis validation du comportement global de la carte.",
+                    "<strong>Mesures & Signaux d'entrée/sortie :</strong> Relevé et vérification des signaux logiques d'entrée/sortie sur chaque circuit intégré ainsi que contrôle visuel de l'affichage 7 segments.",
+                    "<strong>Diagnostic & Correction :</strong> Localisation précise des dysfonctionnements pouvant survenir sur la carte, rédaction du bilan d'anomalies et mise en œuvre des actions correctives."
                 ],
-                result: "Identification méthodique des défauts matériels, validation complète de la séquence d'affichage de 1 à 6 et remise en conformité de la carte."
+                result: "Identification méthodique des défauts matériels, validation complète de la séquence d'affichage de 1 à 6 et remise en conformité de la carte.",
+                competencies: [
+                    "<strong>Vérifier (AC12.01) :</strong> Appliquer une procédure d'essais bloc par bloc puis globale.",
+                    "<strong>Vérifier (AC12.02, AC12.03) :</strong> Identifier et décrire les dysfonctionnements via l'analyse des signaux logiques d'entrée/sortie."
+                ]
             },
             p3: {
                 context: "Conception d'un module d'acquisition analogique permettant de mesurer la température ambiante et de convertir le signal pour un traitement numérique.",
                 tech: [
                     "<strong>Conditionnement de signal :</strong> Étude du capteur thermique, filtrage analogique et adaptation d'impédance.",
-                    "<strong>Routage KiCad :</strong> Placement optimisé pour limiter l'auto-échauffement du capteur et génération des fichiers de fabrication (AC11.03).",
-                    "<strong>Validation expérimentale (AC12.01) :</strong> Relevés comparatifs en enceinte thermique / banc de mesure et tracé de la courbe d'étalonnage."
+                    "<strong>Routage KiCad :</strong> Placement optimisé pour limiter l'auto-échauffement du capteur et génération des fichiers de fabrication.",
+                    "<strong>Validation expérimentale :</strong> Relevés comparatifs en enceinte thermique / banc de mesure et tracé de la courbe d'étalonnage."
                 ],
-                result: "Écart de mesure conforme aux tolérances attendues sur l'ensemble de la plage de température testée."
+                result: "Écart de mesure conforme aux tolérances attendues sur l'ensemble de la plage de température testée.",
+                competencies: [
+                    "<strong>Concevoir (AC11.03) :</strong> Produire le dossier de fabrication PCB sous KiCad.",
+                    "<strong>Vérifier (AC12.01) :</strong> Appliquer le protocole d'essais et d'étalonnage thermique."
+                ]
             },
             p4: {
                 context: "Ensemble de travaux pratiques et projets sur cartes de développement STM32 Nucleo visant à maîtriser l'architecture embarquée, la programmation bas niveau et le diagnostic.",
                 tech: [
-                    "<strong>Solutions techniques & Prototypage (AC11.02, AC21.01) :</strong> Sélection et configuration des périphériques internes (horloges, GPIO, timers PWM, ADC, bus UART/I2C/SPI) en C/C++.",
+                    "<strong>Solutions techniques & Prototypage :</strong> Sélection et configuration des périphériques internes (horloges, GPIO, timers PWM, ADC, bus UART/I2C/SPI) en C/C++.",
                     "<strong>Interface & affichage :</strong> Pilotage d'afficheurs et gestion d'interruptions matérielles pour une exécution temps réel.",
-                    "<strong>Diagnostic & Cause racine (AC12.02, AC23.03, AC23.04) :</strong> Utilisation du débogueur matériel (points d'arrêt, registres) et de l'oscilloscope pour isoler l'origine exacte des anomalies."
+                    "<strong>Diagnostic & Cause racine :</strong> Utilisation du débogueur matériel (points d'arrêt, registres) et de l'oscilloscope pour isoler l'origine exacte des anomalies."
                 ],
-                result: "Acquisition d'une méthodologie complète de conception, de test et de diagnostic sur microcontrôleurs ARM Cortex-M."
+                result: "Acquisition d'une méthodologie complète de conception, de test et de diagnostic sur microcontrôleurs ARM Cortex-M.",
+                competencies: [
+                    "<strong>Concevoir (AC11.02, AC21.01) :</strong> Prototyper le firmware STM32 en C/C++ et choisir les périphériques adaptés.",
+                    "<strong>Vérifier & Maintenir (AC12.02, AC23.03, AC23.04) :</strong> Diagnostiquer et identifier la cause racine des pannes au débogueur et à l'oscilloscope."
+                ]
             },
             p5: {
                 context: "Application mobile personnelle conçue pour digitaliser sa garde-robe, catégoriser ses vêtements et composer facilement des tenues au quotidien.",
@@ -375,7 +379,7 @@ const translations = {
 
         btn_back_home: "← Back to Home",
         projects_page_title: "All Projects & Competencies",
-        projects_page_lead: "Complete overview of my academic and personal projects in electronics, embedded systems, and software development, mapped to Year 1 & Year 2 BUT GEII (Embedded Systems track) learning outcomes.",
+        projects_page_lead: "Complete overview of my academic and personal projects in electronics, embedded systems, and software development. Click any project to inspect its technical implementation and applied competencies.",
         filter_all: "All",
         filter_school: "Academic Projects",
         filter_personal: "Personal Projects",
@@ -393,73 +397,77 @@ const translations = {
         p5_desc: "Cross-platform mobile app to organize and find clothing items easily.",
         p6_title: "Minecraft Modding in Kotlin",
         p6_desc: "Custom feature development, testing, and runtime issue debugging.",
-        matrix_title: "Mapping Academic Projects to Competencies (Year 1 & Year 2 BUT GEII — Embedded Track)",
-        comp_concevoir: "Design — Year 1 & Year 2 (De-risking & Devising Reliable Solutions)",
-        comp_verifier: "Verify — Year 1 & Year 2 (System Validation Test Protocols)",
-        comp_maintenir: "Maintain — Year 2 (Diagnostics & Root-Cause Analysis)",
-        comp_implanter: "Deploy / Integrate (Embedded Track) — Year 2 (Quality & Conformity)",
-        ac1101: "<strong>AC11.01 | Produce a functional analysis of a simple system:</strong> Specifications and PWM motor control for the line-following robot.",
-        ac1102: "<strong>AC11.02 | Build a prototype for hardware and/or software technical solutions:</strong> STM32 firmware prototyping in C/C++ and hardware interfacing.",
-        ac1103: "<strong>AC11.03 | Draft a manufacturing file from a design file:</strong> KiCad manufacturing output for the line-following robot and temperature sensor.",
-        ac2101: "<strong>AC21.01 | Propose technical solutions aligned with functional analysis:</strong> Selection of STM32 architecture, motor driver, buses, and 2.4 GHz RF / BLE links (RC car).",
-        ac2102: "<strong>AC21.02 | De-risk selected technical solutions:</strong> Power sizing, signal-loss fail-safe protection, and subsystem validation.",
-        ac1201: "<strong>AC12.01 | Apply a test procedure:</strong> Block-by-block and system-wide testing on the electronic dice and temperature sensor validation.",
-        ac1202: "<strong>AC12.02 | Identify a malfunction:</strong> Fault localization via IC input/output signal analysis on the electronic dice, STM32 debugging, and oscilloscope measurements.",
-        ac1203: "<strong>AC12.03 | Describe a malfunction:</strong> Clear technical reporting of discrepancies and faults observed during testing.",
-        ac2201: "<strong>AC22.01 | Identify tests and measurements to validate system operation:</strong> Defining the RF, PWM, and telemetry test plan for the RC vehicle.",
-        ac2303: "<strong>AC23.03 | Diagnose a system malfunction:</strong> Communication bus signal analysis and hardware checks on embedded boards.",
-        ac2304: "<strong>AC23.04 | Identify the root cause of a malfunction:</strong> Isolating hardware/software faults using hardware debuggers and oscilloscopes on STM32 targets.",
-        ac2401: "<strong>AC24.01ESE | Apply a manufacturing procedure to integrate hardware/software components:</strong> PCB component assembly and embedded firmware flashing per manufacturing files.",
-        ac2402: "<strong>AC24.02ESE | Evaluate system conformity:</strong> Electrical and functional verification of assembled boards against schematics and specifications.",
         card_click_more: "Click for more details →",
         modal_sec_context: "Context & Objectives",
         modal_sec_tech: "Technical Implementation",
         modal_sec_result: "Results & Validation",
+        modal_sec_comp: "BUT GEII Competencies Applied",
         project_details: {
             p0: {
                 context: "Year 2 BUT GEII academic project aimed at designing and de-risking a custom RC vehicle and matching transmitter, bridging PCB hardware, wireless links, and embedded firmware.",
                 tech: [
-                    "<strong>Architecture & De-risking (AC21.01, AC21.02):</strong> Component selection (STM32, H-bridge motor driver, servo), power stage sizing, and signal-loss fail-safe implementation.",
+                    "<strong>Architecture & De-risking:</strong> Component selection (STM32, H-bridge motor driver, servo), power stage sizing, and signal-loss fail-safe implementation.",
                     "<strong>Wireless Communication:</strong> Dual 2.4 GHz RF (long-range control) and Bluetooth (telemetry & diagnostics) links with dedicated status LEDs.",
-                    "<strong>Validation Protocol & Integration (AC22.01, AC24.01ESE, AC24.02ESE):</strong> Functional test plan definition, PCB assembly, C/C++ firmware flashing, and system conformity checks."
+                    "<strong>Validation Protocol & Integration:</strong> Functional test plan definition, PCB assembly, C/C++ firmware flashing, and system conformity checks."
                 ],
-                result: "Schematics and PCB routing completed; hardware assembly and wireless link validation currently underway."
+                result: "Schematics and PCB routing completed; hardware assembly and wireless link validation currently underway.",
+                competencies: [
+                    "<strong>Design (AC21.01, AC21.02):</strong> Propose and de-risk technical solutions (STM32, H-bridge, 2.4 GHz RF / BLE, fail-safe).",
+                    "<strong>Verify (AC22.01):</strong> Define validation tests and measurements (RF, PWM, telemetry).",
+                    "<strong>Deploy ESE (AC24.01ESE, AC24.02ESE):</strong> Execute PCB/firmware integration procedures and evaluate system conformity."
+                ]
             },
             p1: {
                 context: "First-year BUT GEII academic project focused on designing the onboard electronics for an autonomous line-following robot.",
                 tech: [
-                    "<strong>Functional Analysis (AC11.01):</strong> System specifications, infrared optical sensor array sizing, and motor drive stage design.",
+                    "<strong>Functional Analysis:</strong> System specifications, infrared optical sensor array sizing, and motor drive stage design.",
                     "<strong>ECAD Layout:</strong> Schematic capture and PCB routing in KiCad respecting trace width rules and ground plane integrity.",
-                    "<strong>Manufacturing Package (AC11.03):</strong> Generation of Gerber files, drill files, and Bill of Materials (BOM) ready for production."
+                    "<strong>Manufacturing Package:</strong> Generation of Gerber files, drill files, and Bill of Materials (BOM) ready for production."
                 ],
-                result: "Manufactured and working PCB driving differential PWM motor control based on sensor feedback."
+                result: "Manufactured and working PCB driving differential PWM motor control based on sensor feedback.",
+                competencies: [
+                    "<strong>Design (AC11.01):</strong> Produce functional analysis for the system and PWM motor drive.",
+                    "<strong>Design (AC11.03):</strong> Draft the complete KiCad manufacturing package (Gerbers, drill files, BOM)."
+                ]
             },
             p2: {
                 context: "Academic project focused on verifying the operation of an electronic dice—a circuit board that generates a number between 1 and 6 and shows it on a 7-segment display.",
                 tech: [
-                    "<strong>Block-by-Block Analysis (AC12.01):</strong> Individual study of each IC corresponding to a specific function (clock generation, counting, 7-segment decoding), followed by full-board system verification.",
-                    "<strong>I/O Signal Measurements (AC12.02):</strong> Probing input and output logic signals on every chip and inspecting the 7-segment display output.",
-                    "<strong>Fault Diagnosis & Repair (AC12.03):</strong> Locating board malfunctions, documenting observed discrepancies, and implementing corrective fixes."
+                    "<strong>Block-by-Block Analysis:</strong> Individual study of each IC corresponding to a specific function (clock generation, counting, 7-segment decoding), followed by full-board system verification.",
+                    "<strong>I/O Signal Measurements:</strong> Probing input and output logic signals on every chip and inspecting the 7-segment display output.",
+                    "<strong>Fault Diagnosis & Repair:</strong> Locating board malfunctions, documenting observed discrepancies, and implementing corrective fixes."
                 ],
-                result: "Systematic localization of hardware faults, full validation of the 1-to-6 display sequence, and restoration of proper board operation."
+                result: "Systematic localization of hardware faults, full validation of the 1-to-6 display sequence, and restoration of proper board operation.",
+                competencies: [
+                    "<strong>Verify (AC12.01):</strong> Apply block-by-block and full-system test procedures.",
+                    "<strong>Verify (AC12.02, AC12.03):</strong> Identify and document malfunctions through IC input/output logic signal probing."
+                ]
             },
             p3: {
                 context: "Design of an analog acquisition module to measure ambient temperature and condition the signal for digital processing.",
                 tech: [
                     "<strong>Signal Conditioning:</strong> Thermal sensor analysis, analog filtering, and impedance matching.",
-                    "<strong>KiCad Routing:</strong> Thermal-aware component placement to minimize self-heating and manufacturing file export (AC11.03).",
-                    "<strong>Experimental Validation (AC12.01):</strong> Comparative measurements and calibration curve plotting."
+                    "<strong>KiCad Routing:</strong> Thermal-aware component placement to minimize self-heating and manufacturing file export.",
+                    "<strong>Experimental Validation:</strong> Comparative measurements and calibration curve plotting."
                 ],
-                result: "Measurement accuracy verified within expected tolerances across the tested temperature range."
+                result: "Measurement accuracy verified within expected tolerances across the tested temperature range.",
+                competencies: [
+                    "<strong>Design (AC11.03):</strong> Produce the KiCad PCB manufacturing documentation.",
+                    "<strong>Verify (AC12.01):</strong> Apply experimental testing and thermal calibration procedures."
+                ]
             },
             p4: {
                 context: "Series of embedded labs and projects on STM32 Nucleo boards to master embedded architecture, bare-metal/HAL programming, and root-cause diagnostics.",
                 tech: [
-                    "<strong>Technical Solutions & Prototyping (AC11.02, AC21.01):</strong> Peripheral selection and setup (clock tree, GPIO, PWM timers, ADCs, UART/I2C/SPI buses) in C/C++.",
+                    "<strong>Technical Solutions & Prototyping:</strong> Peripheral selection and setup (clock tree, GPIO, PWM timers, ADCs, UART/I2C/SPI buses) in C/C++.",
                     "<strong>Peripherals & Display:</strong> Display drivers and hardware interrupt handling for real-time responsiveness.",
-                    "<strong>Diagnostics & Root Cause (AC12.02, AC23.03, AC23.04):</strong> Hardware debugger breakpoints, register inspection, and oscilloscope waveform analysis to isolate fault root causes."
+                    "<strong>Diagnostics & Root Cause:</strong> Hardware debugger breakpoints, register inspection, and oscilloscope waveform analysis to isolate fault root causes."
                 ],
-                result: "Solid end-to-end methodology in designing, testing, and diagnosing ARM Cortex-M embedded systems."
+                result: "Solid end-to-end methodology in designing, testing, and diagnosing ARM Cortex-M embedded systems.",
+                competencies: [
+                    "<strong>Design (AC11.02, AC21.01):</strong> Prototype C/C++ STM32 firmware and select suitable internal peripherals.",
+                    "<strong>Verify & Maintain (AC12.02, AC23.03, AC23.04):</strong> Diagnose and pinpoint fault root causes using hardware debuggers and oscilloscopes."
+                ]
             },
             p5: {
                 context: "Personal mobile app built to digitize a wardrobe, categorize clothing items, and plan daily outfits effortlessly.",
@@ -631,7 +639,7 @@ const translations = {
 
         btn_back_home: "← ホームに戻る",
         projects_page_title: "プロジェクト・専門スキル一覧",
-        projects_page_lead: "電子工学、組込みシステム、ソフトウェア開発における学校課題プロジェクトおよび個人プロジェクトの一覧と、BUT GEII（1・2年次ESEコース）の到達目標との対応表です。",
+        projects_page_lead: "電子工学、組込みシステム、ソフトウェア開発における学校課題プロジェクトおよび個人プロジェクトの一覧です。各カードをクリックすると詳細と活用スキルが表示されます。",
         filter_all: "すべて",
         filter_school: "学校プロジェクト",
         filter_personal: "個人プロジェクト",
@@ -649,73 +657,77 @@ const translations = {
         p5_desc: "日々の衣類を整理・検索できるモバイルアプリケーションの開発。",
         p6_title: "Minecraft Mod開発 (Kotlin)",
         p6_desc: "独自機能の実装、動作テスト、実行時エラーの解析と修正。",
-        matrix_title: "学校プロジェクトと専門スキルの対応（BUT 1・2年次 GEII — ESEコース）",
-        comp_concevoir: "設計 — レベル B.U.T. 1 & 2（技術解の提案とリスク低減）",
-        comp_verifier: "検証 — レベル B.U.T. 1 & 2（検証試験プロトコルの策定）",
-        comp_maintenir: "保守 — レベル B.U.T. 2（故障診断と根本原因の特定）",
-        comp_implanter: "実装・統合（ESEコース）— レベル B.U.T. 2（品質管理と適合性評価）",
-        ac1101: "<strong>AC11.01 | 単純なシステムの機能分析：</strong> ライントレースロボットの仕様およびPWMモーター制御。",
-        ac1102: "<strong>AC11.02 | ハードウェア／ソフトウェア技術解の試作実現：</strong> C/C++によるSTM32ファームウェアの試作およびハードウェア制御。",
-        ac1103: "<strong>AC11.03 | 設計資料からの製造資料作成：</strong> KiCad基板（ライントレースロボット、温度センサー）の製造データ作成。",
-        ac2101: "<strong>AC21.01 | 機能分析に基づく技術解の提案：</strong> STM32構成、モータードライバ、2.4 GHz RF／BLE通信の選定（RCカー）。",
-        ac2102: "<strong>AC21.02 | 採用した技術解のリスク低減：</strong> 電源設計、信号途絶時のフェイルセーフ実装、サブシステム単位での検証。",
-        ac1201: "<strong>AC12.01 | 試験手順の適用：</strong> 電子サイコロのブロック単位・全体試験および温度センサーの測定値検証。",
-        ac1202: "<strong>AC12.02 | 不具合の特定：</strong> 電子サイコロの各IC入出力信号解析による故障箇所特定、STM32実機デバッグ、オシロスコープ波形測定。",
-        ac1203: "<strong>AC12.03 | 不具合の記述：</strong> 試験中に確認された異常や相違の技術的記録。",
-        ac2201: "<strong>AC22.01 | システム動作を検証するための試験・測定項目の特定：</strong> RCカーのRF通信・PWM・テレメトリ検証計画の策定。",
-        ac2303: "<strong>AC23.03 | システム内の不具合の診断：</strong> 通信バス信号の解析および組込み基板のハードウェア点検。",
-        ac2304: "<strong>AC23.04 | 不具合の根本原因の特定：</strong> ハードウェアデバッガとオシロスコープを用いたSTM32実機での原因切り分け。",
-        ac2401: "<strong>AC24.01ESE | 製造手順に従ったハードウェア／ソフトウェア部品の実装：</strong> 製造資料に基づくPCB部品実装および組込みファームウェア書き込み。",
-        ac2402: "<strong>AC24.02ESE | システムの適合性評価：</strong> 製作した基板の回路図・仕様書に対する電気的および機能的適合確認。",
         card_click_more: "クリックして詳細を見る →",
         modal_sec_context: "背景・目的",
         modal_sec_tech: "技術的な実装内容",
         modal_sec_result: "結果・検証状況",
+        modal_sec_comp: "活用した BUT GEII 専門スキル",
         project_details: {
             p0: {
                 context: "BUT GEII 2年次の学校プロジェクトとして、電子回路設計・無線通信・組込みファームウェアを統合し、信頼性の高いRCカーと専用送信機を開発しています。",
                 tech: [
-                    "<strong>アーキテクチャ設計とリスク低減 (AC21.01, AC21.02)：</strong> STM32、Hブリッジドライバ、サーボの選定、電源回路設計、通信途絶時フェイルセーフの実装。",
+                    "<strong>アーキテクチャ設計とリスク低減：</strong> STM32、Hブリッジドライバ、サーボの選定、電源回路設計、通信途絶時フェイルセーフの実装。",
                     "<strong>無線通信：</strong> 2.4 GHz RF（長距離制御）とBluetooth（テレメトリ・診断）のデュアル通信および状態表示LEDを実装。",
-                    "<strong>検証計画と実装・適合性評価 (AC22.01, AC24.01ESE, AC24.02ESE)：</strong> 機能試験計画の策定、PCB部品実装、C/C++ファームウェア書き込みおよび適合性検証。"
+                    "<strong>検証計画と実装・適合性評価：</strong> 機能試験計画の策定、PCB部品実装、C/C++ファームウェア書き込みおよび適合性検証。"
                 ],
-                result: "回路図およびPCBレイアウトが完了し、現在ハードウェア実装と無線通信の検証を進めています。"
+                result: "回路図およびPCBレイアウトが完了し、現在ハードウェア実装と無線通信の検証を進めています。",
+                competencies: [
+                    "<strong>設計 (AC21.01, AC21.02)：</strong> 技術解の提案とリスク低減（STM32、Hブリッジ、2.4 GHz RF / BLE、フェイルセーフ）。",
+                    "<strong>検証 (AC22.01)：</strong> 動作検証のための試験・測定項目の特定（RF、PWM、テレメトリ）。",
+                    "<strong>実装 ESE (AC24.01ESE, AC24.02ESE)：</strong> 製造手順に基づくPCB/ファームウェア実装および適合性評価。"
+                ]
             },
             p1: {
                 context: "自律走行ライントレースロボットの車載電子回路を設計するBUT GEII 1年次のプロジェクトです。",
                 tech: [
-                    "<strong>機能分析 (AC11.01)：</strong> 仕様策定、赤外線光学センサーアレイおよびモーター駆動回路の選定。",
+                    "<strong>機能分析：</strong> 仕様策定、赤外線光学センサーアレイおよびモーター駆動回路の選定。",
                     "<strong>電子CAD設計：</strong> 配線幅やグラウンドプレーンを考慮したKiCadでの回路図・PCBレイアウト作成。",
-                    "<strong>製造データ作成 (AC11.03)：</strong> 製造用のガーバーデータ、ドリルデータ、部品表（BOM）の作成。"
+                    "<strong>製造データ作成：</strong> 製造用のガーバーデータ、ドリルデータ、部品表（BOM）の作成。"
                 ],
-                result: "基板を製作し、センサー入力に応じたPWM制御による自律走行を達成しました。"
+                result: "基板を製作し、センサー入力に応じたPWM制御による自律走行を達成しました。",
+                competencies: [
+                    "<strong>設計 (AC11.01)：</strong> システムおよびPWMモーター制御の機能分析。",
+                    "<strong>設計 (AC11.03)：</strong> KiCad製造資料（ガーバー、ドリル、BOM）の作成。"
+                ]
             },
             p2: {
                 context: "1から6までの数字を生成し7セグメント表示器に表示する「電子サイコロ」基板の動作状態を検証する学校プロジェクトです。",
                 tech: [
-                    "<strong>機能ブロック別の段階的検証 (AC12.01)：</strong> 各機能（クロック生成、カウンタ、7セグメントデコーダ）を担う部品を個別に解析した上で、基板全体の動作を統合検証。",
-                    "<strong>入出力信号の測定 (AC12.02)：</strong> 各ICの入出力ロジック信号の波形測定と7セグメント表示状態の確認。",
-                    "<strong>故障診断と是正対応 (AC12.03)：</strong> 基板上で発生し得る不具合箇所の特定、異常内容の記録、および修復に必要な対策の実施。"
+                    "<strong>機能ブロック別の段階的検証：</strong> 各機能（クロック生成、カウンタ、7セグメントデコーダ）を担う部品を個別に解析した上で、基板全体の動作を統合検証。",
+                    "<strong>入出力信号の測定：</strong> 各ICの入出力ロジック信号の波形測定と7セグメント表示状態の確認。",
+                    "<strong>故障診断と是正対応：</strong> 基板上で発生し得る不具合箇所の特定、異常内容の記録、および修復に必要な対策の実施。"
                 ],
-                result: "ハードウェア不具合の体系的な原因特定と、1〜6の表示シーケンスの正常動作を検証しました。"
+                result: "ハードウェア不具合の体系的な原因特定と、1〜6の表示シーケンスの正常動作を検証しました。",
+                competencies: [
+                    "<strong>検証 (AC12.01)：</strong> ブロック単位および基板全体の試験手順の適用。",
+                    "<strong>検証 (AC12.02, AC12.03)：</strong> 各IC入出力信号の解析による不具合の特定と記述。"
+                ]
             },
             p3: {
                 context: "周囲温度を測定し、デジタル処理向けに信号を調整するアナログ計測モジュールの設計プロジェクトです。",
                 tech: [
                     "<strong>信号処理：</strong> 温度センサーの特性解析、アナログフィルタリング、インピーダンス整合。",
-                    "<strong>KiCadレイアウト：</strong> 自己発熱を抑える部品配置の最適化と製造データ出力 (AC11.03)。",
-                    "<strong>実験的検証 (AC12.01)：</strong> 基準温度計との比較測定および校正曲線の作成。"
+                    "<strong>KiCadレイアウト：</strong> 自己発熱を抑える部品配置の最適化と製造データ出力。",
+                    "<strong>実験的検証：</strong> 基準温度計との比較測定および校正曲線の作成。"
                 ],
-                result: "測定対象範囲全体において許容誤差内の精度を確認しました。"
+                result: "測定対象範囲全体において許容誤差内の精度を確認しました。",
+                competencies: [
+                    "<strong>設計 (AC11.03)：</strong> KiCadによるPCB製造資料の作成。",
+                    "<strong>検証 (AC12.01)：</strong> 実験的試験および温度校正手順の適用。"
+                ]
             },
             p4: {
                 context: "STM32 Nucleo開発ボードを用いたマイコン構成、低レイヤ制御および根本原因診断の実習プロジェクト群です。",
                 tech: [
-                    "<strong>技術解の選定と試作 (AC11.02, AC21.01)：</strong> C/C++によるクロック設定、GPIO、PWMタイマー、ADC、通信バス(UART/I2C/SPI)の実装。",
+                    "<strong>技術解の選定と試作：</strong> C/C++によるクロック設定、GPIO、PWMタイマー、ADC、通信バス(UART/I2C/SPI)の実装。",
                     "<strong>周辺機器・表示制御：</strong> ディスプレイ駆動およびリアルタイム応答のためのハードウェア割り込み処理。",
-                    "<strong>故障診断と原因特定 (AC12.02, AC23.03, AC23.04)：</strong> ハードウェアデバッガとオシロスコープを用いた波形解析による根本原因の特定。"
+                    "<strong>故障診断と原因特定：</strong> ハードウェアデバッガとオシロスコープを用いた波形解析による根本原因の特定。"
                 ],
-                result: "ARM Cortex-M組込みシステムの設計・検証・診断に関する一貫した手法を習得しました。"
+                result: "ARM Cortex-M組込みシステムの設計・検証・診断に関する一貫した手法を習得しました。",
+                competencies: [
+                    "<strong>設計 (AC11.02, AC21.01)：</strong> C/C++によるSTM32ファームウェア試作と適切な周辺機器の選定。",
+                    "<strong>検証・保守 (AC12.02, AC23.03, AC23.04)：</strong> デバッガとオシロスコープを用いた不具合の診断と根本原因の特定。"
+                ]
             },
             p5: {
                 context: "手持ちの衣類をデジタル管理し、日々のコーディネートを素早く決められる個人開発のモバイルアプリです。",
@@ -887,7 +899,7 @@ const translations = {
 
         btn_back_home: "← 返回首页",
         projects_page_title: "全部项目与专业能力",
-        projects_page_lead: "涵盖电子工程、嵌入式系统与软件开发的课程项目及个人项目合集，并关联 BUT GEII（一、二学年电子与嵌入式方向）核心能力指标。",
+        projects_page_lead: "涵盖电子工程、嵌入式系统与软件开发的课程项目及个人项目合集。点击任意项目可查看详细技术实现与所运用的专业能力。",
         filter_all: "全部",
         filter_school: "课程项目",
         filter_personal: "个人项目",
@@ -905,73 +917,77 @@ const translations = {
         p5_desc: "用于日常整理与快速查找衣物的跨平台移动应用程序。",
         p6_title: "Minecraft 模组开发 (Kotlin)",
         p6_desc: "自定义游戏功能开发、测试及运行时错误排查。",
-        matrix_title: "课程项目与专业能力关联（BUT 1 & BUT 2 GEII — 电子与嵌入式方向）",
-        comp_concevoir: "设计能力 — B.U.T. 1 & 2 级（方案可靠化与风险控制）",
-        comp_verifier: "验证能力 — B.U.T. 1 & 2 级（系统验证测试方案制定）",
-        comp_maintenir: "维护能力 — B.U.T. 2 级（故障诊断与根因定位）",
-        comp_implanter: "部署与集成（ESE方向）— B.U.T. 2 级（质量流程与符合性评估）",
-        ac1101: "<strong>AC11.01 | 编写简单系统的功能分析：</strong> 循迹机器人的功能指标与PWM电机控制。",
-        ac1102: "<strong>AC11.02 | 实现软硬件技术方案原型：</strong> 基于 C/C++ 的 STM32 固件原型开发与硬件接口控制。",
-        ac1103: "<strong>AC11.03 | 根据设计文件编写制造文件：</strong> 循迹机器人与温度传感器KiCad电路板的制造文件准备。",
-        ac2101: "<strong>AC21.01 | 提出符合功能分析的技术方案：</strong> STM32 架构选型、电机驱动器及 2.4 GHz RF / BLE 无线链路设计（遥控车）。",
-        ac2102: "<strong>AC21.02 | 降低所选技术方案的风险：</strong> 电源功率核算、信号丢失保护（Fail-safe）及子系统分步验证。",
-        ac1201: "<strong>AC12.01 | 执行测试流程：</strong> 电子骰子分模块与整体功能测试及温度传感器测量验证。",
-        ac1202: "<strong>AC12.02 | 识别系统故障：</strong> 通过分析电子骰子各芯片输入/输出信号定位故障，结合 STM32 调试与示波器波形测量。",
-        ac1203: "<strong>AC12.03 | 描述系统故障：</strong> 清晰记录测试中发现的异常与偏差问题。",
-        ac2201: "<strong>AC22.01 | 确定验证系统运行所需的测试与测量：</strong> 制定遥控车射频通信、PWM 控制及遥测验证方案。",
-        ac2303: "<strong>AC23.03 | 诊断系统故障：</strong> 通信总线信号分析与嵌入式电路板硬件检测。",
-        ac2304: "<strong>AC23.04 | 确定故障根本原因：</strong> 结合硬件调试器与示波器在 STM32 目标板上定位软硬件故障根因。",
-        ac2401: "<strong>AC24.01ESE | 按制造规程部署硬件与软件组件：</strong> 根据制造文件完成 PCB 元器件焊接装配与嵌入式固件烧录。",
-        ac2402: "<strong>AC24.02ESE | 评估系统符合性：</strong> 对照原理图与技术规范验证已装配电路板的电气与功能一致性。",
         card_click_more: "点击查看详情 →",
         modal_sec_context: "项目背景与目标",
         modal_sec_tech: "技术实现细节",
         modal_sec_result: "成果与验证状态",
+        modal_sec_comp: "所运用的 BUT GEII 专业能力",
         project_details: {
             p0: {
                 context: "BUT GEII 第二学年综合性课程工程项目，旨在设计并可靠化定制遥控车及配套遥控器，打通PCB硬件设计、无线通信与嵌入式固件开发。",
                 tech: [
-                    "<strong>架构设计与风险控制 (AC21.01, AC21.02)：</strong> 完成 STM32、H 桥电机驱动与舵机选型、供电级核算及信号丢失保护（Fail-safe）机制。",
+                    "<strong>架构设计与风险控制：</strong> 完成 STM32、H 桥电机驱动与舵机选型、供电级核算及信号丢失保护（Fail-safe）机制。",
                     "<strong>无线通信：</strong> 实现 2.4 GHz 射频（远距离控制）与蓝牙（遥测与诊断）双模链路，并配备独立状态指示灯。",
-                    "<strong>验证方案与部署符合性 (AC22.01, AC24.01ESE, AC24.02ESE)：</strong> 制定功能测试计划，完成 PCB 组件装配、C/C++ 固件烧录与系统符合性检验。"
+                    "<strong>验证方案与部署符合性：</strong> 制定功能测试计划，完成 PCB 组件装配、C/C++ 固件烧录与系统符合性检验。"
                 ],
-                result: "已完成原理图与 PCB 布线，目前正在进行硬件装配与无线通信链路联调。"
+                result: "已完成原理图与 PCB 布线，目前正在进行硬件装配与无线通信链路联调。",
+                competencies: [
+                    "<strong>设计能力 (AC21.01, AC21.02)：</strong> 提出并降低技术方案风险（STM32、H 桥、2.4 GHz RF / BLE、Fail-safe）。",
+                    "<strong>验证能力 (AC22.01)：</strong> 确定系统验证测试与测量方案（射频、PWM、遥测）。",
+                    "<strong>部署能力 ESE (AC24.01ESE, AC24.02ESE)：</strong> 执行 PCB/固件部署流程并评估系统符合性。"
+                ]
             },
             p1: {
                 context: "BUT GEII 第一学年工程项目，旨在为自主循迹机器人设计完整的车载电子控制系统。",
                 tech: [
-                    "<strong>功能分析 (AC11.01)：</strong> 制定系统技术指标，完成红外光电传感器阵列与电机驱动级选型。",
+                    "<strong>功能分析：</strong> 制定系统技术指标，完成红外光电传感器阵列与电机驱动级选型。",
                     "<strong>电子CAD设计：</strong> 在 KiCad 中绘制原理图并完成 PCB 布线，严格遵循线宽与接地平面规范。",
-                    "<strong>制造文件编制 (AC11.03)：</strong> 生成可直接用于打样生产的 Gerber 文件、钻孔文件及物料清单（BOM）。"
+                    "<strong>制造文件编制：</strong> 生成可直接用于打样生产的 Gerber 文件、钻孔文件及物料清单（BOM）。"
                 ],
-                result: "完成电路板制作与调试，实现根据传感器反馈的差速 PWM 电机循迹控制。"
+                result: "完成电路板制作与调试，实现根据传感器反馈的差速 PWM 电机循迹控制。",
+                competencies: [
+                    "<strong>设计能力 (AC11.01)：</strong> 编写系统与 PWM 电机控制的功能分析。",
+                    "<strong>设计能力 (AC11.03)：</strong> 编制完整的 KiCad 制造文件（Gerber、钻孔、BOM）。"
+                ]
             },
             p2: {
                 context: "课程实践项目，旨在验证电子骰子电路板的工作状态——该电路板可随机生成 1 至 6 之间的数字并通过七段数码管显示。",
                 tech: [
-                    "<strong>分模块与整体功能分析 (AC12.01)：</strong> 针对对应不同功能（时钟脉冲、计数、七段译码）的元器件逐一独立分析，随后验证整板协同工作状态。",
-                    "<strong>芯片输入/输出信号测量 (AC12.02)：</strong> 检测每颗芯片的输入/输出逻辑信号，并核对七段数码管的实际显示效果。",
-                    "<strong>故障定位与修复 (AC12.03)：</strong> 精准定位电路板可能出现的各类故障，记录异常现象并实施相应的修复方案。"
+                    "<strong>分模块与整体功能分析：</strong> 针对对应不同功能（时钟脉冲、计数、七段译码）的元器件逐一独立分析，随后验证整板协同工作状态。",
+                    "<strong>芯片输入/输出信号测量：</strong> 检测每颗芯片的输入/输出逻辑信号，并核对七段数码管的实际显示效果。",
+                    "<strong>故障定位与修复：</strong> 精准定位电路板可能出现的各类故障，记录异常现象并实施相应的修复方案。"
                 ],
-                result: "系统定位并排除了硬件故障，完整验证了 1 至 6 的数码管显示逻辑并使电路板恢复正常工作。"
+                result: "系统定位并排除了硬件故障，完整验证了 1 至 6 的数码管显示逻辑并使电路板恢复正常工作。",
+                competencies: [
+                    "<strong>验证能力 (AC12.01)：</strong> 执行分模块与整板系统测试流程。",
+                    "<strong>验证能力 (AC12.02, AC12.03)：</strong> 通过分析各芯片输入/输出逻辑信号识别并描述故障。"
+                ]
             },
             p3: {
                 context: "设计模拟信号采集模块，用于测量环境温度并将信号调理后供数字系统处理。",
                 tech: [
                     "<strong>信号调理：</strong> 热敏传感器特性分析、模拟滤波电路及阻抗匹配设计。",
-                    "<strong>KiCad布线：</strong> 优化元器件布局以减少自发热影响，并导出完整制造文件 (AC11.03)。",
-                    "<strong>实验验证 (AC12.01)：</strong> 开展对比测温实验并绘制传感器校准曲线。"
+                    "<strong>KiCad布线：</strong> 优化元器件布局以减少自发热影响，并导出完整制造文件。",
+                    "<strong>实验验证：</strong> 开展对比测温实验并绘制传感器校准曲线。"
                 ],
-                result: "在测试温度范围内，测量误差均控制在预期公差之内。"
+                result: "在测试温度范围内，测量误差均控制在预期公差之内。",
+                competencies: [
+                    "<strong>设计能力 (AC11.03)：</strong> 生成 KiCad PCB 生产制造文件。",
+                    "<strong>验证能力 (AC12.01)：</strong> 执行实验测试与温度校准流程。"
+                ]
             },
             p4: {
                 context: "基于 STM32 Nucleo 开发板的系列嵌入式实验与项目，深入掌握嵌入式架构、底层固件开发与故障根因诊断。",
                 tech: [
-                    "<strong>技术方案与原型开发 (AC11.02, AC21.01)：</strong> 使用 C/C++ 选型并配置时钟树、GPIO、PWM 定时器、ADC 及通信总线（UART、I2C、SPI）。",
+                    "<strong>技术方案与原型开发：</strong> 使用 C/C++ 选型并配置时钟树、GPIO、PWM 定时器、ADC 及通信总线（UART、I2C、SPI）。",
                     "<strong>外设与显示驱动：</strong> 编写显示屏驱动及硬件中断服务程序，保障系统实时响应。",
-                    "<strong>故障诊断与根因定位 (AC12.02, AC23.03, AC23.04)：</strong> 结合硬件调试器与示波器波形分析精准隔离软硬件故障根因。"
+                    "<strong>故障诊断与根因定位：</strong> 结合硬件调试器与示波器波形解析精准隔离软硬件故障根因。"
                 ],
-                result: "掌握了 ARM Cortex-M 嵌入式系统的设计、验证与故障诊断完整方法。"
+                result: "掌握了 ARM Cortex-M 嵌入式系统的设计、验证与故障诊断完整方法。",
+                competencies: [
+                    "<strong>设计能力 (AC11.02, AC21.01)：</strong> 使用 C/C++ 开发 STM32 固件原型并选型片上外设。",
+                    "<strong>验证与维护 (AC12.02, AC23.03, AC23.04)：</strong> 结合调试器与示波器诊断并定位故障根本原因。"
+                ]
             },
             p5: {
                 context: "个人开发的跨平台移动应用，用于数字化管理个人衣橱、分类整理衣物并快速搭配日常穿搭。",
@@ -1016,7 +1032,7 @@ const translations = {
         hobby_trek_desc: "热爱自然中的长途徒步与野外露营（Bivouac）：自主规划路线、独立管理户外装备、锻炼耐力，在自然中放松身心。",
         hobby_bia_meta: "航空 • 认证证书",
         hobby_bia_title: "航空领域与航空入门证书（BIA）",
-        hobby_bia_desc: "持有法国航空入门证书（BIA），对空气动力学、气象学、航空导航及飞行器高可靠性嵌入式航电系统抱有浓厚兴趣。",
+        hobby_bia_desc: "持有法国航空入门证书（BIA），对空气力学、气象学、航空导航及飞行器高可靠性嵌入式航电系统抱有浓厚兴趣。",
         life_sec_assoc: "校园社团参与",
         assoc_bde_meta: "蒙彼利埃IUT • 学生自治会",
         assoc_bde_title: "GEII 学生会（BDE）核心成员",
