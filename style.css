@@ -1,13 +1,13 @@
 :root {
-    --bg: #f8fafc;
+    --bg: #f6f7f9;
     --surface: #ffffff;
-    --ink: #0f172a;
-    --muted: #475569;
-    --border: #e2e8f0;
-    --accent: #2563eb;
-    --accent-hover: #1d4ed8;
-    --accent-soft: #eff6ff;
-    --radius: 14px;
+    --ink: #111827;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --accent: #1f2937;
+    --accent-hover: #111827;
+    --accent-soft: #f3f4f6;
+    --radius: 12px;
     --max-w: 1120px;
 }
 
@@ -38,7 +38,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(248, 250, 252, 0.9);
+    background: rgba(246, 247, 249, 0.92);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
 }
@@ -91,8 +91,8 @@ nav a:hover {
 }
 
 nav a.active-link {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
+    color: var(--ink);
+    border-bottom-color: var(--ink);
     font-weight: 600;
 }
 
@@ -105,7 +105,6 @@ nav a.active-link {
     border: 1px solid var(--border);
     border-radius: 999px;
     padding: 0.32rem 0.75rem;
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
 .lang-icon {
@@ -127,8 +126,8 @@ nav a.active-link {
 
 .auto-translate-banner {
     background: var(--accent-soft);
-    color: var(--accent);
-    border-top: 1px solid #dbeafe;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
     text-align: center;
     font-size: 0.82rem;
     font-weight: 500;
@@ -188,13 +187,14 @@ section {
 
 .eyebrow {
     display: inline-block;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 0.03em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--muted);
     background: var(--accent-soft);
-    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--border);
+    padding: 0.32rem 0.8rem;
     border-radius: 999px;
     margin-bottom: 1.15rem;
 }
@@ -243,11 +243,11 @@ section {
     max-width: 310px;
     aspect-ratio: 4 / 5;
     margin: 0 auto;
-    border-radius: 18px;
+    border-radius: 16px;
     overflow: hidden;
-    background: linear-gradient(145deg, var(--accent-soft) 0%, #e0e7ff 100%);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
-    box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.14);
+    box-shadow: 0 12px 28px -12px rgba(17, 24, 39, 0.12);
 }
 
 .hero-photo-frame img {
@@ -277,8 +277,8 @@ section {
 .hero-photo-fallback svg {
     width: 44px;
     height: 44px;
-    color: var(--accent);
-    opacity: 0.75;
+    color: var(--muted);
+    opacity: 0.7;
 }
 
 /* Buttons */
@@ -314,8 +314,8 @@ section {
 }
 
 .btn-secondary:hover {
-    border-color: #cbd5e1;
-    background: #f1f5f9;
+    border-color: #d1d5db;
+    background: var(--accent-soft);
 }
 
 .section-actions-below {
@@ -324,16 +324,16 @@ section {
     justify-content: flex-start;
 }
 
-/* Grids & Cards */
+/* Grids & Cards (2x2 et 3 colonnes) */
 .grid-2 {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
 .grid-3 {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
@@ -348,8 +348,8 @@ section {
 }
 
 .card:hover {
-    box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.08);
-    border-color: #cbd5e1;
+    box-shadow: 0 10px 22px -10px rgba(17, 24, 39, 0.08);
+    border-color: #d1d5db;
 }
 
 .card h3 {
@@ -375,7 +375,7 @@ section {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--accent);
+    color: var(--muted);
     margin-bottom: 0.45rem;
 }
 
@@ -419,7 +419,7 @@ section {
     font-size: 0.78rem;
     font-weight: 600;
     color: var(--muted);
-    background: var(--bg);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
     padding: 0.22rem 0.62rem;
     border-radius: 6px;
@@ -436,7 +436,7 @@ section {
 .status-wip {
     font-size: 0.75rem;
     font-weight: 700;
-    color: #b45309;
+    color: #92400e;
     background: #fef3c7;
     border: 1px solid #fde68a;
     padding: 0.2rem 0.6rem;
@@ -446,7 +446,7 @@ section {
 .status-done {
     font-size: 0.75rem;
     font-weight: 700;
-    color: #15803d;
+    color: #166534;
     background: #dcfce7;
     border: 1px solid #bbf7d0;
     padding: 0.2rem 0.6rem;
@@ -456,28 +456,29 @@ section {
 .category-pill {
     font-size: 0.75rem;
     font-weight: 600;
-    color: var(--accent);
+    color: var(--ink);
     background: var(--accent-soft);
+    border: 1px solid var(--border);
     padding: 0.2rem 0.6rem;
     border-radius: 999px;
 }
 
 .category-pill.personal {
-    color: #6d28d9;
-    background: #f3e8ff;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
 }
 
 /* Featured Project Preview (Home) */
 .featured-preview {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 18px;
+    border-radius: 16px;
     padding: 1.75rem;
     display: grid;
     grid-template-columns: 1fr 1.25fr;
     gap: 2rem;
     align-items: center;
-    box-shadow: 0 10px 25px -12px rgba(15, 23, 42, 0.07);
 }
 
 .preview-media {
@@ -486,7 +487,7 @@ section {
     aspect-ratio: 16 / 10;
     border-radius: 12px;
     overflow: hidden;
-    background: linear-gradient(145deg, var(--accent-soft) 0%, #e0e7ff 100%);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
 }
 
@@ -502,7 +503,7 @@ section {
 .featured-subtitle {
     font-size: 0.92rem;
     font-weight: 600;
-    color: var(--accent);
+    color: var(--muted);
     margin-bottom: 0.75rem;
 }
 
@@ -528,7 +529,7 @@ section {
 
 .filter-btn:hover {
     color: var(--ink);
-    border-color: #cbd5e1;
+    border-color: #d1d5db;
 }
 
 .filter-btn.active {
@@ -552,7 +553,7 @@ section {
     border-radius: 10px;
     overflow: hidden;
     margin-bottom: 1.1rem;
-    background: linear-gradient(145deg, var(--accent-soft) 0%, #e0e7ff 100%);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
 }
 
@@ -583,7 +584,7 @@ section {
 .project-media-fallback svg {
     width: 28px;
     height: 28px;
-    color: var(--accent);
+    color: var(--muted);
     opacity: 0.75;
 }
 
@@ -592,7 +593,7 @@ section {
     padding-top: 1rem;
     font-size: 0.86rem;
     font-weight: 600;
-    color: var(--accent);
+    color: var(--ink);
 }
 
 /* CV Box (About Page) */
@@ -600,7 +601,7 @@ section {
     margin-top: 1rem;
     padding: 1rem;
     border-radius: 10px;
-    background: var(--bg);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
 }
 
@@ -622,7 +623,7 @@ section {
     position: fixed;
     inset: 0;
     z-index: 200;
-    background: rgba(15, 23, 42, 0.55);
+    background: rgba(17, 24, 39, 0.55);
     backdrop-filter: blur(4px);
     display: flex;
     align-items: center;
@@ -636,9 +637,9 @@ section {
     max-height: 90vh;
     overflow-y: auto;
     background: var(--surface);
-    border-radius: 18px;
+    border-radius: 16px;
     border: 1px solid var(--border);
-    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.28);
+    box-shadow: 0 25px 50px -12px rgba(17, 24, 39, 0.25);
     padding: 2rem 2.25rem;
     position: relative;
 }
@@ -664,7 +665,7 @@ section {
 }
 
 .modal-close:hover {
-    background: #f1f5f9;
+    background: var(--accent-soft);
 }
 
 .modal-grid {
@@ -687,7 +688,7 @@ section {
     aspect-ratio: 16 / 10;
     border-radius: 12px;
     overflow: hidden;
-    background: linear-gradient(145deg, var(--accent-soft) 0%, #e0e7ff 100%);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
 }
 
@@ -707,10 +708,10 @@ section {
 }
 
 .modal-section h4 {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--accent);
+    color: var(--ink);
     margin-bottom: 0.55rem;
 }
 
@@ -726,7 +727,7 @@ section {
     font-size: 0.88rem;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--accent);
+    color: var(--ink);
     margin-bottom: 0.65rem;
 }
 
@@ -759,7 +760,8 @@ section {
 .comp-badge {
     display: inline-block;
     background: var(--accent-soft);
-    color: var(--accent);
+    color: var(--ink);
+    border: 1px solid var(--border);
     font-weight: 700;
     font-size: 0.78rem;
     padding: 0.15rem 0.5rem;
@@ -789,7 +791,7 @@ footer {
 /* Responsive */
 @media (max-width: 900px) {
     .grid-3 {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .featured-preview {
