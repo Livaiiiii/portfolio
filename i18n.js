@@ -141,7 +141,7 @@ const translations = {
         modal_sec_context: "Contexte & Objectifs",
         modal_sec_tech: "Réalisations techniques",
         modal_sec_result: "Résultats & Validation",
-        modal_sec_comp: "Compétences BUT GEII mobilisées",
+        modal_sec_comp: "Compétences BUT GEII (AC & Description)",
         project_details: {
             p0: {
                 context: "Projet académique de BUT 2 GEII visant à concevoir et fiabiliser un véhicule radiocommandé et sa télécommande dédiée, en reliant conception électronique, radiofréquence et développement embarqué.",
@@ -152,9 +152,31 @@ const translations = {
                 ],
                 result: "Schémas électriques et routage PCB finalisés ; implantation matérielle et validation des communications sans fil en cours.",
                 competencies: [
-                    "<strong>Concevoir (AC21.01, AC21.02) :</strong> Proposer et dérisquer les solutions techniques (STM32, pont en H, RF 2.4 GHz / BLE, fail-safe).",
-                    "<strong>Vérifier (AC22.01) :</strong> Identifier les tests et mesures de validation (RF, PWM, télémétrie).",
-                    "<strong>Implanter ESE (AC24.01ESE, AC24.02ESE) :</strong> Appliquer la procédure d'implantation PCB/firmware et évaluer la conformité."
+                    {
+                        code: "Concevoir • AC21.01",
+                        title: "Proposer des solutions techniques liées à l'analyse fonctionnelle",
+                        desc: "Choix de l'architecture STM32, du driver moteur en pont en H, des bus de communication et des liaisons sans fil RF 2.4 GHz / Bluetooth."
+                    },
+                    {
+                        code: "Concevoir • AC21.02",
+                        title: "Dérisquer les solutions techniques retenues",
+                        desc: "Dimensionnement des étages d'alimentation, protection contre les pertes de signal (fail-safe) et validation par sous-ensembles."
+                    },
+                    {
+                        code: "Vérifier • AC22.01",
+                        title: "Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système",
+                        desc: "Élaboration du protocole d'essais pour valider la portée radio, la commande PWM des moteurs et la télémétrie."
+                    },
+                    {
+                        code: "Implanter ESE • AC24.01ESE",
+                        title: "Appliquer une procédure de fabrication pour implanter les composants matériels et/ou logiciels",
+                        desc: "Assemblage des composants sur les circuits imprimés et flashage du firmware embarqué C/C++."
+                    },
+                    {
+                        code: "Implanter ESE • AC24.02ESE",
+                        title: "Évaluer la conformité du système",
+                        desc: "Vérification électrique et fonctionnelle des cartes assemblées par rapport aux schémas et au cahier des charges."
+                    }
                 ]
             },
             p1: {
@@ -166,8 +188,16 @@ const translations = {
                 ],
                 result: "Carte fabriquée et fonctionnelle permettant le pilotage différentiel des moteurs en PWM selon l'écart mesuré par les capteurs.",
                 competencies: [
-                    "<strong>Concevoir (AC11.01) :</strong> Produire l'analyse fonctionnelle du système et de la commande moteur PWM.",
-                    "<strong>Concevoir (AC11.03) :</strong> Rédiger le dossier de fabrication KiCad complet (Gerber, perçage, BOM)."
+                    {
+                        code: "Concevoir • AC11.01",
+                        title: "Produire une analyse fonctionnelle d'un système simple",
+                        desc: "Définition des spécifications des capteurs optiques infrarouges et de la commande différentielle des moteurs en PWM."
+                    },
+                    {
+                        code: "Concevoir • AC11.03",
+                        title: "Rédiger un dossier de fabrication à partir d'un dossier de conception",
+                        desc: "Routage PCB sous KiCad et génération des fichiers Gerber, de perçage et de la nomenclature (BOM)."
+                    }
                 ]
             },
             p2: {
@@ -179,8 +209,21 @@ const translations = {
                 ],
                 result: "Identification méthodique des défauts matériels, validation complète de la séquence d'affichage de 1 à 6 et remise en conformité de la carte.",
                 competencies: [
-                    "<strong>Vérifier (AC12.01) :</strong> Appliquer une procédure d'essais bloc par bloc puis globale.",
-                    "<strong>Vérifier (AC12.02, AC12.03) :</strong> Identifier et décrire les dysfonctionnements via l'analyse des signaux logiques d'entrée/sortie."
+                    {
+                        code: "Vérifier • AC12.01",
+                        title: "Appliquer une procédure d'essais",
+                        desc: "Tests séquentiels bloc par bloc (oscillateur, compteur, décodeur 7 segments) suivis de la validation globale de la carte."
+                    },
+                    {
+                        code: "Vérifier • AC12.02",
+                        title: "Identifier un dysfonctionnement",
+                        desc: "Relevé et analyse des signaux logiques en entrée et en sortie de chaque circuit intégré pour localiser les composants défaillants."
+                    },
+                    {
+                        code: "Vérifier • AC12.03",
+                        title: "Décrire un dysfonctionnement",
+                        desc: "Rédaction d'un compte-rendu structuré des anomalies constatées et des actions correctives appliquées."
+                    }
                 ]
             },
             p3: {
@@ -192,8 +235,16 @@ const translations = {
                 ],
                 result: "Écart de mesure conforme aux tolérances attendues sur l'ensemble de la plage de température testée.",
                 competencies: [
-                    "<strong>Concevoir (AC11.03) :</strong> Produire le dossier de fabrication PCB sous KiCad.",
-                    "<strong>Vérifier (AC12.01) :</strong> Appliquer le protocole d'essais et d'étalonnage thermique."
+                    {
+                        code: "Concevoir • AC11.03",
+                        title: "Rédiger un dossier de fabrication à partir d'un dossier de conception",
+                        desc: "Routage de la carte d'acquisition thermique sous KiCad et export des fichiers de production."
+                    },
+                    {
+                        code: "Vérifier • AC12.01",
+                        title: "Appliquer une procédure d'essais",
+                        desc: "Réalisation des relevés de température sur banc de mesure et tracé de la courbe d'étalonnage."
+                    }
                 ]
             },
             p4: {
@@ -205,8 +256,21 @@ const translations = {
                 ],
                 result: "Acquisition d'une méthodologie complète de conception, de test et de diagnostic sur microcontrôleurs ARM Cortex-M.",
                 competencies: [
-                    "<strong>Concevoir (AC11.02, AC21.01) :</strong> Prototyper le firmware STM32 en C/C++ et choisir les périphériques adaptés.",
-                    "<strong>Vérifier & Maintenir (AC12.02, AC23.03, AC23.04) :</strong> Diagnostiquer et identifier la cause racine des pannes au débogueur et à l'oscilloscope."
+                    {
+                        code: "Concevoir • AC11.02",
+                        title: "Réaliser un prototype pour des solutions techniques matériel et/ou logiciel",
+                        desc: "Développement et test de firmware embarqué en C/C++ sur cible STM32 Nucleo avec gestion d'interruptions."
+                    },
+                    {
+                        code: "Concevoir • AC21.01",
+                        title: "Proposer des solutions techniques liées à l'analyse fonctionnelle",
+                        desc: "Sélection et paramétrage des périphériques internes adaptés (timers PWM, ADC, bus UART/I2C/SPI)."
+                    },
+                    {
+                        code: "Maintenir • AC23.03 & AC23.04",
+                        title: "Diagnostiquer un dysfonctionnement et identifier sa cause racine",
+                        desc: "Analyse des trames sur bus de communication, inspection des registres au débogueur et mesures à l'oscilloscope."
+                    }
                 ]
             },
             p5: {
@@ -401,7 +465,7 @@ const translations = {
         modal_sec_context: "Context & Objectives",
         modal_sec_tech: "Technical Implementation",
         modal_sec_result: "Results & Validation",
-        modal_sec_comp: "BUT GEII Competencies Applied",
+        modal_sec_comp: "BUT GEII Competencies (Learning Outcomes & Description)",
         project_details: {
             p0: {
                 context: "Year 2 BUT GEII academic project aimed at designing and de-risking a custom RC vehicle and matching transmitter, bridging PCB hardware, wireless links, and embedded firmware.",
@@ -412,9 +476,31 @@ const translations = {
                 ],
                 result: "Schematics and PCB routing completed; hardware assembly and wireless link validation currently underway.",
                 competencies: [
-                    "<strong>Design (AC21.01, AC21.02):</strong> Propose and de-risk technical solutions (STM32, H-bridge, 2.4 GHz RF / BLE, fail-safe).",
-                    "<strong>Verify (AC22.01):</strong> Define validation tests and measurements (RF, PWM, telemetry).",
-                    "<strong>Deploy ESE (AC24.01ESE, AC24.02ESE):</strong> Execute PCB/firmware integration procedures and evaluate system conformity."
+                    {
+                        code: "Design • AC21.01",
+                        title: "Propose technical solutions aligned with functional analysis",
+                        desc: "Selecting the STM32 microcontroller architecture, H-bridge motor driver, communication buses, and 2.4 GHz RF / BLE links."
+                    },
+                    {
+                        code: "Design • AC21.02",
+                        title: "De-risk selected technical solutions",
+                        desc: "Sizing power stages, implementing a signal-loss fail-safe mechanism, and validating subsystems incrementally."
+                    },
+                    {
+                        code: "Verify • AC22.01",
+                        title: "Identify tests and measurements to validate system operation",
+                        desc: "Defining the validation test protocol for RF range, PWM motor control, and telemetry."
+                    },
+                    {
+                        code: "Deploy ESE • AC24.01ESE",
+                        title: "Apply a manufacturing procedure to integrate hardware/software components",
+                        desc: "Soldering and assembling PCB components and flashing the embedded C/C++ firmware."
+                    },
+                    {
+                        code: "Deploy ESE • AC24.02ESE",
+                        title: "Evaluate system conformity",
+                        desc: "Conducting electrical and functional checks on assembled boards against schematics and specifications."
+                    }
                 ]
             },
             p1: {
@@ -426,8 +512,16 @@ const translations = {
                 ],
                 result: "Manufactured and working PCB driving differential PWM motor control based on sensor feedback.",
                 competencies: [
-                    "<strong>Design (AC11.01):</strong> Produce functional analysis for the system and PWM motor drive.",
-                    "<strong>Design (AC11.03):</strong> Draft the complete KiCad manufacturing package (Gerbers, drill files, BOM)."
+                    {
+                        code: "Design • AC11.01",
+                        title: "Produce a functional analysis of a simple system",
+                        desc: "Specifying the infrared optical sensor array and differential PWM motor control stage."
+                    },
+                    {
+                        code: "Design • AC11.03",
+                        title: "Draft a manufacturing file from a design file",
+                        desc: "Routing the PCB in KiCad and generating Gerber, drill, and Bill of Materials (BOM) files."
+                    }
                 ]
             },
             p2: {
@@ -439,8 +533,21 @@ const translations = {
                 ],
                 result: "Systematic localization of hardware faults, full validation of the 1-to-6 display sequence, and restoration of proper board operation.",
                 competencies: [
-                    "<strong>Verify (AC12.01):</strong> Apply block-by-block and full-system test procedures.",
-                    "<strong>Verify (AC12.02, AC12.03):</strong> Identify and document malfunctions through IC input/output logic signal probing."
+                    {
+                        code: "Verify • AC12.01",
+                        title: "Apply a test procedure",
+                        desc: "Executing sequential block-by-block tests (oscillator, counter, 7-segment decoder) followed by full-board validation."
+                    },
+                    {
+                        code: "Verify • AC12.02",
+                        title: "Identify a malfunction",
+                        desc: "Probing and analyzing logic input/output signals on each IC to isolate faulty components."
+                    },
+                    {
+                        code: "Verify • AC12.03",
+                        title: "Describe a malfunction",
+                        desc: "Writing a structured fault report documenting observed discrepancies and corrective actions."
+                    }
                 ]
             },
             p3: {
@@ -452,8 +559,16 @@ const translations = {
                 ],
                 result: "Measurement accuracy verified within expected tolerances across the tested temperature range.",
                 competencies: [
-                    "<strong>Design (AC11.03):</strong> Produce the KiCad PCB manufacturing documentation.",
-                    "<strong>Verify (AC12.01):</strong> Apply experimental testing and thermal calibration procedures."
+                    {
+                        code: "Design • AC11.03",
+                        title: "Draft a manufacturing file from a design file",
+                        desc: "Routing the thermal acquisition PCB in KiCad and exporting production manufacturing files."
+                    },
+                    {
+                        code: "Verify • AC12.01",
+                        title: "Apply a test procedure",
+                        desc: "Performing benchmark temperature measurements and plotting the sensor calibration curve."
+                    }
                 ]
             },
             p4: {
@@ -465,8 +580,21 @@ const translations = {
                 ],
                 result: "Solid end-to-end methodology in designing, testing, and diagnosing ARM Cortex-M embedded systems.",
                 competencies: [
-                    "<strong>Design (AC11.02, AC21.01):</strong> Prototype C/C++ STM32 firmware and select suitable internal peripherals.",
-                    "<strong>Verify & Maintain (AC12.02, AC23.03, AC23.04):</strong> Diagnose and pinpoint fault root causes using hardware debuggers and oscilloscopes."
+                    {
+                        code: "Design • AC11.02",
+                        title: "Build a prototype for hardware and/or software technical solutions",
+                        desc: "Developing and testing C/C++ embedded firmware on STM32 Nucleo boards using hardware interrupts."
+                    },
+                    {
+                        code: "Design • AC21.01",
+                        title: "Propose technical solutions aligned with functional analysis",
+                        desc: "Selecting and configuring appropriate internal peripherals (PWM timers, ADCs, UART/I2C/SPI buses)."
+                    },
+                    {
+                        code: "Maintain • AC23.03 & AC23.04",
+                        title: "Diagnose a malfunction and identify its root cause",
+                        desc: "Analyzing communication bus frames, inspecting debugger registers, and probing waveforms on an oscilloscope."
+                    }
                 ]
             },
             p5: {
@@ -661,7 +789,7 @@ const translations = {
         modal_sec_context: "背景・目的",
         modal_sec_tech: "技術的な実装内容",
         modal_sec_result: "結果・検証状況",
-        modal_sec_comp: "活用した BUT GEII 専門スキル",
+        modal_sec_comp: "BUT GEII 専門スキル（到達目標 AC と内容）",
         project_details: {
             p0: {
                 context: "BUT GEII 2年次の学校プロジェクトとして、電子回路設計・無線通信・組込みファームウェアを統合し、信頼性の高いRCカーと専用送信機を開発しています。",
@@ -672,9 +800,31 @@ const translations = {
                 ],
                 result: "回路図およびPCBレイアウトが完了し、現在ハードウェア実装と無線通信の検証を進めています。",
                 competencies: [
-                    "<strong>設計 (AC21.01, AC21.02)：</strong> 技術解の提案とリスク低減（STM32、Hブリッジ、2.4 GHz RF / BLE、フェイルセーフ）。",
-                    "<strong>検証 (AC22.01)：</strong> 動作検証のための試験・測定項目の特定（RF、PWM、テレメトリ）。",
-                    "<strong>実装 ESE (AC24.01ESE, AC24.02ESE)：</strong> 製造手順に基づくPCB/ファームウェア実装および適合性評価。"
+                    {
+                        code: "設計 • AC21.01",
+                        title: "機能分析に基づく技術解の提案",
+                        desc: "STM32マイコン構成、Hブリッジモータードライバ、通信バスおよび 2.4 GHz RF / BLE 無線方式の選定。"
+                    },
+                    {
+                        code: "設計 • AC21.02",
+                        title: "採用した技術解のリスク低減",
+                        desc: "電源回路の設計計算、信号途絶時のフェイルセーフ実装、サブシステムごとの段階的検証。"
+                    },
+                    {
+                        code: "検証 • AC22.01",
+                        title: "システム動作を検証するための試験・測定項目の特定",
+                        desc: "無線通信距離、PWMモーター制御、テレメトリを検証するための試験計画の策定。"
+                    },
+                    {
+                        code: "実装 ESE • AC24.01ESE",
+                        title: "製造手順に従ったハードウェア／ソフトウェア部品の実装",
+                        desc: "プリント基板への電子部品実装および組込みC/C++ファームウェアの書き込み。"
+                    },
+                    {
+                        code: "実装 ESE • AC24.02ESE",
+                        title: "システムの適合性評価",
+                        desc: "製作した基板の回路図および仕様書に対する電気的・機能的適合性の検証。"
+                    }
                 ]
             },
             p1: {
@@ -686,8 +836,16 @@ const translations = {
                 ],
                 result: "基板を製作し、センサー入力に応じたPWM制御による自律走行を達成しました。",
                 competencies: [
-                    "<strong>設計 (AC11.01)：</strong> システムおよびPWMモーター制御の機能分析。",
-                    "<strong>設計 (AC11.03)：</strong> KiCad製造資料（ガーバー、ドリル、BOM）の作成。"
+                    {
+                        code: "設計 • AC11.01",
+                        title: "単純なシステムの機能分析の作成",
+                        desc: "赤外線光学センサー配列およびPWM差動モーター制御の仕様策定。"
+                    },
+                    {
+                        code: "設計 • AC11.03",
+                        title: "設計資料からの製造資料作成",
+                        desc: "KiCadでのPCBルーティングおよびガーバー・ドリル・部品表（BOM）データの生成。"
+                    }
                 ]
             },
             p2: {
@@ -699,8 +857,21 @@ const translations = {
                 ],
                 result: "ハードウェア不具合の体系的な原因特定と、1〜6の表示シーケンスの正常動作を検証しました。",
                 competencies: [
-                    "<strong>検証 (AC12.01)：</strong> ブロック単位および基板全体の試験手順の適用。",
-                    "<strong>検証 (AC12.02, AC12.03)：</strong> 各IC入出力信号の解析による不具合の特定と記述。"
+                    {
+                        code: "検証 • AC12.01",
+                        title: "試験手順の適用",
+                        desc: "発振・カウンタ・7セグメントデコーダの各ブロック単位の試験と基板全体の統合検証。"
+                    },
+                    {
+                        code: "検証 • AC12.02",
+                        title: "不具合の特定",
+                        desc: "各ICの入出力ロジック信号を測定・解析し、故障箇所を特定。"
+                    },
+                    {
+                        code: "検証 • AC12.03",
+                        title: "不具合の記述",
+                        desc: "確認された異常内容および実施した是正処置に関する技術報告書の作成。"
+                    }
                 ]
             },
             p3: {
@@ -712,8 +883,16 @@ const translations = {
                 ],
                 result: "測定対象範囲全体において許容誤差内の精度を確認しました。",
                 competencies: [
-                    "<strong>設計 (AC11.03)：</strong> KiCadによるPCB製造資料の作成。",
-                    "<strong>検証 (AC12.01)：</strong> 実験的試験および温度校正手順の適用。"
+                    {
+                        code: "設計 • AC11.03",
+                        title: "設計資料からの製造資料作成",
+                        desc: "KiCadによる温度計測用PCBのルーティングと製造データの出力。"
+                    },
+                    {
+                        code: "検証 • AC12.01",
+                        title: "試験手順の適用",
+                        desc: "測定ベンチでの比較温度計測および校正曲線の作成。"
+                    }
                 ]
             },
             p4: {
@@ -725,8 +904,21 @@ const translations = {
                 ],
                 result: "ARM Cortex-M組込みシステムの設計・検証・診断に関する一貫した手法を習得しました。",
                 competencies: [
-                    "<strong>設計 (AC11.02, AC21.01)：</strong> C/C++によるSTM32ファームウェア試作と適切な周辺機器の選定。",
-                    "<strong>検証・保守 (AC12.02, AC23.03, AC23.04)：</strong> デバッガとオシロスコープを用いた不具合の診断と根本原因の特定。"
+                    {
+                        code: "設計 • AC11.02",
+                        title: "ハードウェア／ソフトウェア技術解の試作実現",
+                        desc: "STM32 Nucleoターゲット上でのC/C++組込みファームウェアおよび割り込み処理の実装・検証。"
+                    },
+                    {
+                        code: "設計 • AC21.01",
+                        title: "機能分析に基づく技術解の提案",
+                        desc: "用途に応じた内部周辺機能（PWMタイマー、ADC、UART/I2C/SPIバス）の選定と設定。"
+                    },
+                    {
+                        code: "保守 • AC23.03 & AC23.04",
+                        title: "不具合の診断と根本原因の特定",
+                        desc: "通信バス信号の解析、デバッガでのレジスタ確認、オシロスコープ測定による原因切り分け。"
+                    }
                 ]
             },
             p5: {
@@ -921,7 +1113,7 @@ const translations = {
         modal_sec_context: "项目背景与目标",
         modal_sec_tech: "技术实现细节",
         modal_sec_result: "成果与验证状态",
-        modal_sec_comp: "所运用的 BUT GEII 专业能力",
+        modal_sec_comp: "BUT GEII 专业能力（关键学习指标 AC 与说明）",
         project_details: {
             p0: {
                 context: "BUT GEII 第二学年综合性课程工程项目，旨在设计并可靠化定制遥控车及配套遥控器，打通PCB硬件设计、无线通信与嵌入式固件开发。",
@@ -932,9 +1124,31 @@ const translations = {
                 ],
                 result: "已完成原理图与 PCB 布线，目前正在进行硬件装配与无线通信链路联调。",
                 competencies: [
-                    "<strong>设计能力 (AC21.01, AC21.02)：</strong> 提出并降低技术方案风险（STM32、H 桥、2.4 GHz RF / BLE、Fail-safe）。",
-                    "<strong>验证能力 (AC22.01)：</strong> 确定系统验证测试与测量方案（射频、PWM、遥测）。",
-                    "<strong>部署能力 ESE (AC24.01ESE, AC24.02ESE)：</strong> 执行 PCB/固件部署流程并评估系统符合性。"
+                    {
+                        code: "设计能力 • AC21.01",
+                        title: "提出符合功能分析的技术方案",
+                        desc: "完成 STM32 微控制器架构、H 桥电机驱动器、通信总线及 2.4 GHz RF / 蓝牙双模链路的选型设计。"
+                    },
+                    {
+                        code: "设计能力 • AC21.02",
+                        title: "降低所选技术方案的风险",
+                        desc: "进行电源供电核算、实现信号丢失保护（Fail-safe）机制并分模块逐步验证。"
+                    },
+                    {
+                        code: "验证能力 • AC22.01",
+                        title: "确定验证系统运行所需的测试与测量",
+                        desc: "制定用于验证射频通信距离、PWM 电机控制与遥测数据的功能测试方案。"
+                    },
+                    {
+                        code: "部署能力 ESE • AC24.01ESE",
+                        title: "按制造规程部署硬件与软件组件",
+                        desc: "完成 PCB 电路板元器件焊接装配并烧录嵌入式 C/C++ 固件。"
+                    },
+                    {
+                        code: "部署能力 ESE • AC24.02ESE",
+                        title: "评估系统符合性",
+                        desc: "对照电气原理图与技术规范对已装配电路板进行电气及功能符合性检验。"
+                    }
                 ]
             },
             p1: {
@@ -946,8 +1160,16 @@ const translations = {
                 ],
                 result: "完成电路板制作与调试，实现根据传感器反馈的差速 PWM 电机循迹控制。",
                 competencies: [
-                    "<strong>设计能力 (AC11.01)：</strong> 编写系统与 PWM 电机控制的功能分析。",
-                    "<strong>设计能力 (AC11.03)：</strong> 编制完整的 KiCad 制造文件（Gerber、钻孔、BOM）。"
+                    {
+                        code: "设计能力 • AC11.01",
+                        title: "编写简单系统的功能分析",
+                        desc: "制定红外光电传感器阵列及差速 PWM 电机驱动控制的技术规格。"
+                    },
+                    {
+                        code: "设计能力 • AC11.03",
+                        title: "根据设计文件编写制造文件",
+                        desc: "在 KiCad 中完成 PCB 布线并导出 Gerber、钻孔及物料清单（BOM）文件。"
+                    }
                 ]
             },
             p2: {
@@ -959,8 +1181,21 @@ const translations = {
                 ],
                 result: "系统定位并排除了硬件故障，完整验证了 1 至 6 的数码管显示逻辑并使电路板恢复正常工作。",
                 competencies: [
-                    "<strong>验证能力 (AC12.01)：</strong> 执行分模块与整板系统测试流程。",
-                    "<strong>验证能力 (AC12.02, AC12.03)：</strong> 通过分析各芯片输入/输出逻辑信号识别并描述故障。"
+                    {
+                        code: "验证能力 • AC12.01",
+                        title: "执行测试流程",
+                        desc: "依次开展时钟发生、计数、七段译码等分模块测试及整板系统综合验证。"
+                    },
+                    {
+                        code: "验证能力 • AC12.02",
+                        title: "识别系统故障",
+                        desc: "测量并分析每颗集成电路芯片的输入/输出逻辑信号，精准定位故障元器件。"
+                    },
+                    {
+                        code: "验证能力 • AC12.03",
+                        title: "描述系统故障",
+                        desc: "编写结构化故障诊断报告，记录异常现象及所采取的修复措施。"
+                    }
                 ]
             },
             p3: {
@@ -972,8 +1207,16 @@ const translations = {
                 ],
                 result: "在测试温度范围内，测量误差均控制在预期公差之内。",
                 competencies: [
-                    "<strong>设计能力 (AC11.03)：</strong> 生成 KiCad PCB 生产制造文件。",
-                    "<strong>验证能力 (AC12.01)：</strong> 执行实验测试与温度校准流程。"
+                    {
+                        code: "设计能力 • AC11.03",
+                        title: "根据设计文件编写制造文件",
+                        desc: "在 KiCad 中完成温度采集 PCB 布线并生成生产制造文件。"
+                    },
+                    {
+                        code: "验证能力 • AC12.01",
+                        title: "执行测试流程",
+                        desc: "在测试台上开展对比测温实验并绘制传感器校准曲线。"
+                    }
                 ]
             },
             p4: {
@@ -985,8 +1228,21 @@ const translations = {
                 ],
                 result: "掌握了 ARM Cortex-M 嵌入式系统的设计、验证与故障诊断完整方法。",
                 competencies: [
-                    "<strong>设计能力 (AC11.02, AC21.01)：</strong> 使用 C/C++ 开发 STM32 固件原型并选型片上外设。",
-                    "<strong>验证与维护 (AC12.02, AC23.03, AC23.04)：</strong> 结合调试器与示波器诊断并定位故障根本原因。"
+                    {
+                        code: "设计能力 • AC11.02",
+                        title: "实现软硬件技术方案原型",
+                        desc: "在 STM32 Nucleo 目标板上开发并验证基于硬件中断的 C/C++ 嵌入式固件。"
+                    },
+                    {
+                        code: "设计能力 • AC21.01",
+                        title: "提出符合功能分析的技术方案",
+                        desc: "选型并配置匹配的片上外设（PWM 定时器、ADC、UART/I2C/SPI 通信总线）。"
+                    },
+                    {
+                        code: "维护能力 • AC23.03 & AC23.04",
+                        title: "诊断系统故障并确定根本原因",
+                        desc: "结合通信总线信号分析、硬件调试器寄存器查看与示波器测量定位故障根因。"
+                    }
                 ]
             },
             p5: {
